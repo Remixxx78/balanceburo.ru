@@ -357,7 +357,7 @@ a{color:inherit}
 
 /* Article system v3: quiet reading, color belongs to images */
 .art-page{--art-theme:#f3ecdc;--art-blue:#2481cc;--art-dim:#aaa;--art-gap:80px;--art-radius:40px;--art-btn-h:64px;--art-offset:324px;padding-bottom:96px}
-.art-theme-yellow{--art-theme:#f2cf5b}.art-theme-lime{--art-theme:#b9e15c}.art-theme-lilac{--art-theme:#a89bff}.art-theme-turquoise{--art-theme:#62d6cb}.art-theme-blue{--art-theme:#c9d6ee}.art-theme-pink{--art-theme:#f4c7d6}
+.art-theme-yellow{--art-theme:#f2cf5b}.art-theme-lime{--art-theme:#b9e15c}.art-theme-lilac{--art-theme:#a89bff}.art-theme-turquoise{--art-theme:#62d6cb}.art-theme-blue{--art-theme:#c9d6ee}.art-theme-pink{--art-theme:#f4c7d6}.art-theme-coral{--art-theme:#f4a08c}.art-theme-sky{--art-theme:#8ecdf5}.art-theme-mint{--art-theme:#a6e8c4}.art-theme-sand{--art-theme:#e4c99b}
 .art-page [id]{scroll-margin-top:112px}
 .art-page :is(h1,h2,h3){overflow-wrap:anywhere}
 .art-page :is(a,summary,[tabindex]):focus-visible{outline:2px solid #fff;outline-offset:5px}
