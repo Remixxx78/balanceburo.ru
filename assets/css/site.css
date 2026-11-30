@@ -1363,6 +1363,9 @@ a:is(:hover,:focus-visible) .circle,a.circle:is(:hover,:focus-visible){backgroun
 .art-key--ill>p{margin:0}
 .art-body .art-key--ill>.art-ill{margin:0;border-radius:18px;width:150px}
 .art-split{align-items:start}
+/* Кадр кейса выше текста рядом (пачка 4, 30.11): колонка кадра уже, чтобы под текстом не оставалась пустая дыра. Текст по-прежнему сверху (решение 21.11). На телефоне split — колонка, правило не действует. */
+.art-split--fit{grid-template-columns:minmax(0,1fr) minmax(0,.6fr)}.art-split--fit:has(>figure:first-child){grid-template-columns:minmax(0,.6fr) minmax(0,1fr)}
+.art-split--fit-s{grid-template-columns:minmax(0,1fr) minmax(0,.42fr)}.art-split--fit-s:has(>figure:first-child){grid-template-columns:minmax(0,.42fr) minmax(0,1fr)}
 .art-pills{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:24px 0 0;padding:0;list-style:none}
 .art-pills>li{margin:0;padding:12px 22px;border:1px solid #ffffff80;border-radius:999px;font-size:20px;line-height:1.3;color:#fff}
 @media(max-width:700px){.art-body .art-key--ill{grid-template-columns:minmax(0,1fr) 96px;gap:16px;padding:18px 16px 18px 20px}.art-body .art-key--ill>.art-ill{width:96px;border-radius:14px}.art-row-thumb{width:56px;height:42px}.art-pills>li{font-size:18px}}
