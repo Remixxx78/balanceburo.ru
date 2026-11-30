@@ -1279,6 +1279,9 @@ a:is(:hover,:focus-visible) .circle,a.circle:is(:hover,:focus-visible){backgroun
 .art-body > .art-split:is(:has(+ h2),:has(+ .art-case),:last-child) :is(.art-steps,.art-checks) > li:last-child{border-bottom:0}
 .art-author{border-top:0}
 .art-body > .art-case[data-case]:has(+ h2){border-bottom:0}
+/* 30.11 пачка 4: блок перед кейсом или цифрами (у них своя верхняя линия) — без нижней */
+.art-body > .art-case[data-case]:has(+ :is(.art-case[data-case],.art-stats)){border-bottom:0}
+.art-body > .art-compare-mobile:has(+ :is(.art-case[data-case],.art-stats)) .art-compare-card:last-child{border-bottom:0}
 .art-compare-card + .art-compare-card{border-top:0}
 /* Этапы карточками 2×2 со спотами (статья №2, Михаил 18.11: таблица этапов не читалась; 4 в ряд не ставим) */
 .art-cards--stages{grid-template-columns:repeat(2,minmax(0,1fr))}
