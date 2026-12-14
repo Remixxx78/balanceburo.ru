@@ -1398,3 +1398,7 @@ a:is(:hover,:focus-visible) .circle,a.circle:is(:hover,:focus-visible){backgroun
 .art-body .art-logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 28px}
 .art-body .art-logos img{display:block;width:100%;height:auto;border-radius:14px;background:#fff}
 @media(max-width:700px){.art-body .art-logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+
+/* 14.12 вторая кнопка в финальном призыве статьи: Telegram (суд аналитики 14.12) */
+.art-cta-btns{display:flex;flex-direction:column;gap:12px;flex:none}.art-btn--outline{background:#fff;color:#000;border-color:#000;flex:none}.art-page .art-btn--outline:is(:hover,:focus-visible,:active){background:#000;color:#fff}
+@media(max-width:700px){.art-cta-btns{width:100%}.art-cta-btns .art-btn{width:100%}}
