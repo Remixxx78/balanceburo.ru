@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3A2nK0nFW4GdRJjjDAev51xmZ31mV0LpLcAmsMuo19U=' 'sha256-MOYSTOyMmgB4ydDl/zl3+vvwb1OvGmgyCpMioO01FwQ=' 'sha256-b5jjVFfHSflU2TTf+WTAGnOb2ffhgLZjj7OX6we2IvE=' 'sha256-j3tg/cCEqrt02o2p1fNLX6/Lye2WElvX/IZFKz0qJTc=' 'sha256-z3d1g60TJ9oQlj3fXf1E6SUsPNlrEXy/dzOsDwM4fVI=' https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; connect-src 'self' https://balanceburo-forms.solodin-sites.workers.dev https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com wss://mc.yandex.ru wss://mc.yandex.com wss://mc.webvisor.com wss://mc.webvisor.org https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src 'self' data: blob: https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://i.vimeocdn.com; frame-src https://player.vimeo.com blob: https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com; child-src blob: https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://balanceburo-forms.solodin-sites.workers.dev; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Дизайн карусели: структура, лимиты ВК и Telegram — Balance Buro</title>
+<meta name="description" content="Дизайн карусели: четыре роли слайдов, лимиты ВК и Telegram по справкам площадок, сетка и шаблон. Разбор макетов «Азбуки Вкуса» и Яндекс Дзена.">
+<link rel="canonical" href="https://balanceburo.ru/blog/dizajn-karuseli">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-21"><meta property="article:modified_time" content="2026-12-21">
+<meta property="og:site_name" content="Balance Buro">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Дизайн карусели: структура, лимиты ВК и Telegram — Balance Buro">
+<meta property="og:description" content="Дизайн карусели: четыре роли слайдов, лимиты ВК и Telegram по справкам площадок, сетка и шаблон. Разбор макетов «Азбуки Вкуса» и Яндекс Дзена.">
+<meta property="og:url" content="https://balanceburo.ru/blog/dizajn-karuseli">
+<meta property="og:image" content="https://balanceburo.ru/img/og-96d0dff7c.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Дизайн карусели: структура, лимиты ВК и Telegram — Balance Buro">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {
+  font-family: 'InterBB';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-cyrillic-ext.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'InterBB';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'InterBB';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'InterBB';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}/* Inter Italic, Google Fonts / rsms, SIL OFL 1.1. Locally hosted. */
+@font-face {
+  font-family: 'InterBBItalic';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-cyrillic-ext-italic.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'InterBBItalic';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-cyrillic-italic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'InterBBItalic';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-latin-ext-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'InterBBItalic';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-latin-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<link rel="stylesheet" href="/assets/css/site.css?v=202612211000">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://balanceburo.ru/#org","@type":"ProfessionalService","address":[{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Москва","postalCode":"121170","streetAddress":"ул. Дениса Давыдова, 7"},{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Воронеж","streetAddress":"ул. Арсенальная, 3"}],"alternateName":["Баланс Бюро","BALANCE/BURO"],"areaServed":[{"@type":"City","name":"Москва"},{"@type":"City","name":"Санкт-Петербург"},{"@type":"Country","name":"Россия"}],"contactPoint":{"@type":"ContactPoint","areaServed":"RU","availableLanguage":["ru","en"],"contactType":"sales","email":"info@balanceburo.ru","url":"https://t.me/Misolodin"},"description":"Дизайн-студия и креативное агентство: дизайн для SMM, брендинг и фирменный стиль, моушн-дизайн и 3D, фото- и видеопродакшн, веб-дизайн.","email":"info@balanceburo.ru","founder":{"@id":"https://balanceburo.ru/about#mikhail","@type":"Person","name":"Михаил Солодин","sameAs":["https://michaelsolodin.com/"],"url":"https://balanceburo.ru/about"},"image":"https://balanceburo.ru/assets/img/logo-512.png","knowsAbout":["дизайн для SMM","фирменный стиль","брендинг","разработка логотипа","моушн-дизайн","3D-графика","видеопродакшн","веб-дизайн","креативная концепция"],"legalName":"ИП Солодин Михаил Дмитриевич","logo":{"@type":"ImageObject","height":512,"url":"https://balanceburo.ru/assets/img/logo-512.png","width":512},"name":"Balance Buro","sameAs":["https://t.me/Misolodin","https://vk.com/balanceburo","https://ruward.ru/catalog/balanceburo-ru/"],"url":"https://balanceburo.ru/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://balanceburo.ru/","name":"Главная","position":1},{"@type":"ListItem","item":"https://balanceburo.ru/blog","name":"Блог","position":2},{"@type":"ListItem","item":"https://balanceburo.ru/blog/dizajn-karuseli","name":"Дизайн карусели","position":3}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@id":"https://balanceburo.ru/about#mikhail","@type":"Person","jobTitle":"основатель и CEO Balance Buro","name":"Михаил Солодин","sameAs":["https://michaelsolodin.com/"],"url":"https://balanceburo.ru/about"},"dateModified":"2026-12-21","datePublished":"2026-12-21","description":"Дизайн карусели: четыре роли слайдов, лимиты ВК и Telegram по справкам площадок, сетка и шаблон. Разбор макетов «Азбуки Вкуса» и Яндекс Дзена.","headline":"Дизайн карусели для ВК и Telegram: структура, сетка и ошибки","image":"https://balanceburo.ru/img/og-96d0dff7c.jpg","inLanguage":"ru","mainEntityOfPage":"https://balanceburo.ru/blog/dizajn-karuseli","publisher":{"@id":"https://balanceburo.ru/#org"},"url":"https://balanceburo.ru/blog/dizajn-karuseli","wordCount":1426}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Соберите до 10 изображений или видео в одном сообщении: Telegram покажет их как альбом. Предел в 10 элементов указан в документации Telegram; чтобы серия читалась, сделайте слайды одного формата и проверьте первый кадр на телефоне."},"name":"Как сделать карусель в телеграме?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"В обычной записи сообщества можно прикрепить до 10 фото и видео: так собирают карусель-серию. Рекламную карусель создают в кабинете VK Рекламы: от 3 до 6 слайдов, у каждого заголовок до 40 символов."},"name":"Как сделать карусель ВКонтакте?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"В рекламной карусели ВК каждая карточка — статичное изображение 600×600 пикселей. Для записи и альбома Telegram документация размер слайда не называет. Советуем держать один формат на всю серию, лучше квадрат 1:1; вертикаль 4:5 сначала проверьте на пробном посте, потому что ВК автоматически кадрирует изображения нестандартных размеров в карусели."},"name":"Какой размер карусели в ВК и Telegram?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Столько, сколько мыслей в серии, но не больше лимита: 10 в записи ВК и в альбоме Telegram, 6 в рекламной карусели ВК, где слайдов должно быть не меньше трёх. Если мыслей больше, разбейте серию на два поста."},"name":"Сколько слайдов делать в карусели?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"На первом слайде заголовок с обещанием, на остальных одна сетка и один набор шрифтов. Подпись к альбому показывается, если она задана ровно у одной фотографии, поэтому текст поста лучше вынести в подпись к первому кадру."},"name":"Как оформить карусель в Telegram?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Карусель нужна, когда мысль не помещается в один экран: инструкция по шагам, подборка, разбор кейса. Одной картинки хватает для анонса, цитаты или одного факта."},"name":"Чем карусель отличается от поста с одной картинкой?"}]}</script>
+
+<script>
+/* Свои визиты не считаем (Михаил 18.11: «заходы из США — наши»): открыть сайт один раз с ?own=1 на каждом устройстве —
+   счётчики на нём больше не грузятся (localStorage bb-own), ?own=0 — снять. Автотесты (navigator.webdriver) и чужие хосты (localhost, превью, копии сайта) — тоже не считаем. */
+(function(){var o=false;try{var q=/[?&]own=([01])/.exec(location.search);if(q)localStorage.setItem('bb-own',q[1]);o=localStorage.getItem('bb-own')==='1';}catch(e){}var h='balanceburo.ru',n=location.hostname;window.BB_OWN=o||navigator.webdriver===true||(n!==h&&n.slice(-h.length-1)!=='.'+h);})();
+/* P1-8 (18.11): счётчики грузим после load — не делят канал с заголовком и обложкой на мобильном (LCP). */
+window.bbLate=function(f){if(document.readyState==='complete')setTimeout(f,0);else addEventListener('load',function(){setTimeout(f,0);});};
+</script>
+<script>
+window.YM_ID=52077393;window.YM_IDS=[52077393];
+if(!window.BB_OWN){window.ym=window.ym||function(){(ym.a=ym.a||[]).push(arguments)};ym.l=1*new Date();bbLate(function(){var k=document.createElement("script");k.async=1;k.src="https://mc.yandex.ru/metrika/tag.js";document.head.appendChild(k);});
+window.YM_IDS.forEach(function(id){ym(id,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});});}
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+if(!window.BB_OWN){gtag('js',new Date());gtag('config','G-SJNGBJY67E');bbLate(function(){var g=document.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id=G-SJNGBJY67E';document.head.appendChild(g);});}</script>
+<script>window.BB_FORM_ENDPOINT="https://balanceburo-forms.solodin-sites.workers.dev";</script>
+</head>
+<body class="">
+<a class="visually-hidden" href="#main">Перейти к содержимому</a>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__logo" href="/">BALANCE/BURO</a>
+    <a class="hdr__mid" href="/contacts">контакты</a>
+    <button class="hdr__menu" type="button" data-menu-open aria-controls="menu" aria-expanded="false">меню
+      <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M0 1h14M0 6h14M0 11h14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true" role="dialog" aria-label="Меню">
+  <div class="menu__top"><a href="/" style="text-decoration:none;font-size:14px">BALANCE/BURO</a><button class="menu__close" type="button" data-menu-close>закрыть ✕</button></div>
+  <nav class="menu__nav" aria-label="Основное меню">
+    <a href="/">главная</a><a href="/portfolio">проекты</a><a href="/about">агентство</a><a href="/uslugi">услуги</a><a href="/blog">блог</a><a href="/contacts">контакты</a>
+  </nav>
+  <div class="menu__foot">
+    <a href="mailto:info@balanceburo.ru">info@balanceburo.ru</a>
+    <a href="https://t.me/Misolodin" rel="noopener">написать в Telegram</a>
+    <a href="/assets/balanceburo-presentation.pdf" data-pdf rel="noopener" target="_blank">скачать презентацию в pdf (5 мб)</a>
+    <a href="/brif">заполнить бриф онлайн</a>
+  </div>
+</div>
+<main id="main">
+
+
+<div class="art-page art-theme-turquoise wrap">
+  <nav class="crumbs art-crumbs" aria-label="Хлебные крошки"><a href="/">Главная</a> / <a href="/blog">Блог</a> / <span aria-current="page">Дизайн карусели</span></nav>
+  <article>
+    <header class="art-hero">
+      <h1>Дизайн карусели для ВК и Telegram: структура, сетка и ошибки</h1>
+      <div class="art-intro">
+        <div class="art-meta">
+          <time datetime="2026-12-21">21 декабря 2026</time>
+          
+          <span class="art-minutes"><svg viewBox="0 0 32 40" aria-hidden="true"><path d="m5 3 22-1M5 37l22 1M7 4q0 10 9 16Q6 26 7 36m18-32q0 10-9 16 10 6 9 16M11 9l10 1-5 7Zm-1 23 6-8 7 8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>8 мин <small>чтения</small></span></span>
+        </div>
+        <div class="art-lead-wrap"><p class="art-lead">Дизайн карусели: серия слайдов на одной сетке, где каждый экран ведёт к следующему.</p><p class="art-lead-by">Рассказывает агентство Balance Buro</p></div>
+      </div>
+      <div class="art-hero-details">
+      <ul class="art-lead-points art-dots" aria-label="Короткий ответ"><li><em>Карусель ВКонтакте</em> — это пост с несколькими картинками или рекламный формат «Карусель»; карусель в телеграме — это альбом из нескольких изображений.</li><li><em>Структура карусели</em> — это обложка с обещанием, слайды развития по одной мысли и последний слайд с выводом или призывом.</li><li><em>Лимиты площадок</em> — это до 10 фото и видео в записи ВК и в альбоме Telegram, от 3 до 6 карточек в рекламной карусели ВК.</li><li><em>Шаблон карусели</em> — это зафиксированные сетка, кегли, цвета и типы слайдов, по которым команда собирает новую серию из готовых слотов.</li></ul>
+      <div class="art-cover"><img src="/img/dizajn-karuseli-96d0dff7-1600.webp" alt="Дизайн карусели для ВК и Telegram: структура, сетка и ошибки" fetchpriority="high" decoding="async" width="1600" height="900" sizes="(max-width:700px) calc(100vw - 48px), (max-width:1440px) 46vw, 656px" srcset="/img/dizajn-karuseli-96d0dff7-640.webp 640w, /img/dizajn-karuseli-96d0dff7-1280.webp 1280w, /img/dizajn-karuseli-96d0dff7-1600.webp 1600w"></div>
+      </div>
+    </header>
+
+    <div class="art-reading">
+      
+      <aside class="art-toc" aria-label="Содержание статьи">
+        <nav class="art-toc-wide" aria-label="Содержание"><p>Содержание</p><ol><li><a href="#dizajn-karuseli-kogda-ona-nujna-a-kogda-hvatit-o"><span aria-hidden="true">01</span>Дизайн карусели: когда она нужна, а когда хватит одного поста</a></li><li><a href="#struktura-karuseli-oblojka-razvitie-vyvod-prizyv"><span aria-hidden="true">02</span>Структура карусели: обложка, развитие, вывод, призыв</a></li><li><a href="#razmery-karuseli-vkontakte-i-v-telegram-cto-govo"><span aria-hidden="true">03</span>Размеры карусели ВКонтакте и в Telegram: что говорят площадки</a></li><li><a href="#setka-i-srifty-edinyj-stil-na-vseh-slajdah"><span aria-hidden="true">04</span>Сетка и шрифты: единый стиль на всех слайдах</a></li><li><a href="#listanie-kak-sdelat-perehody-mejdu-slajdami"><span aria-hidden="true">05</span>Листание: как сделать переходы между слайдами</a></li><li><a href="#sablon-karuseli-cto-zafiksirovat-ctoby-delat-b"><span aria-hidden="true">06</span>Шаблон карусели: что зафиксировать, чтобы делать быстро</a></li><li><a href="#osibki-karuselej-iz-za-kotoryh-seriu-ne-dolistyv"><span aria-hidden="true">07</span>Ошибки каруселей, из-за которых серию не долистывают</a></li><li><a href="#kogda-zakazat-sablony-karuselej-u-studii"><span aria-hidden="true">08</span>Когда заказать шаблоны каруселей у студии</a></li></ol></nav>
+        <details class="art-toc-small"><summary>Содержание <span class="art-arrow" aria-hidden="true">+</span></summary><nav aria-label="Содержание"><ol><li><a href="#dizajn-karuseli-kogda-ona-nujna-a-kogda-hvatit-o"><span aria-hidden="true">01</span>Дизайн карусели: когда она нужна, а когда хватит одного поста</a></li><li><a href="#struktura-karuseli-oblojka-razvitie-vyvod-prizyv"><span aria-hidden="true">02</span>Структура карусели: обложка, развитие, вывод, призыв</a></li><li><a href="#razmery-karuseli-vkontakte-i-v-telegram-cto-govo"><span aria-hidden="true">03</span>Размеры карусели ВКонтакте и в Telegram: что говорят площадки</a></li><li><a href="#setka-i-srifty-edinyj-stil-na-vseh-slajdah"><span aria-hidden="true">04</span>Сетка и шрифты: единый стиль на всех слайдах</a></li><li><a href="#listanie-kak-sdelat-perehody-mejdu-slajdami"><span aria-hidden="true">05</span>Листание: как сделать переходы между слайдами</a></li><li><a href="#sablon-karuseli-cto-zafiksirovat-ctoby-delat-b"><span aria-hidden="true">06</span>Шаблон карусели: что зафиксировать, чтобы делать быстро</a></li><li><a href="#osibki-karuselej-iz-za-kotoryh-seriu-ne-dolistyv"><span aria-hidden="true">07</span>Ошибки каруселей, из-за которых серию не долистывают</a></li><li><a href="#kogda-zakazat-sablony-karuselej-u-studii"><span aria-hidden="true">08</span>Когда заказать шаблоны каруселей у студии</a></li></ol></nav></details>
+      </aside>
+      
+      <div class="art-body">
+        
+        <h2 id="dizajn-karuseli-kogda-ona-nujna-a-kogda-hvatit-o">Дизайн карусели: когда она нужна, а когда хватит одного поста</h2>
+<p>Дизайн карусели — это работа с серией: слайды должны читаться и по одному, и подряд. Карусель нужна, когда мысль не помещается в один экран: инструкция по шагам, подборка, разбор кейса, сравнение «до и после». Для анонса, цитаты или одного факта хватит одной картинки.</p>
+<p>Если перенести на слайды абзацы длинной статьи, читатель перестанет листать на втором экране. Поэтому серию начинают с вопроса «сколько в ней мыслей?», а не «сколько слайдов поместится».</p>
+<p>Слово «карусель» во ВКонтакте называет два разных объекта. Первый — обычная запись сообщества: по документации метода публикации в неё можно прикрепить до 10 фото и видео, и по умолчанию несколько вложений показываются каруселью, которую листают по одному, как слайд-шоу (<a href="https://dev.vk.ru/ru/method/wall.post" rel="noopener">dev.vk.ru ↗</a>). Второй — рекламный формат «Карусель» в VK Рекламе со своими требованиями. В Telegram серия картинок называется альбомом.</p>
+<h2 id="struktura-karuseli-oblojka-razvitie-vyvod-prizyv">Структура карусели: обложка, развитие, вывод, призыв</h2>
+<p>У хорошей серии четыре роли слайдов, и каждый слайд отвечает на вопрос читателя в этот момент.</p>
+<div class="art-split">
+<ol class="art-steps">
+<li>Обложка. Одна идея заголовком и обещание: что читатель получит, долистав до конца.</li>
+<li>Развитие. Одна мысль на слайд: шаг, пункт подборки, пример. Лишний текст выносят в подпись.</li>
+<li>Вывод. Слайд, который можно сохранить отдельно: правило, чек-лист, итог.</li>
+<li>Призыв. Одно действие: написать, сохранить, перейти. Два призыва на одном слайде спорят друг с другом.</li>
+</ol>
+<figure class="art-ill art-ill--hook"><img alt="Рука держит короткую удочку, на крючке большая пустая квадратная карточка, снизу к ней тянутся три рыбки" decoding="async" height="1400" loading="lazy" src="/img/hook-6761be5b-1120.webp" width="1120"/></figure>
+</div>
+<p>Тот же принцип «одна карточка — одна мысль» виден в постах Яндекс Дзена. Для Дзена мы показали клиенту несколько концепций стиля в презентациях, и главной идеей стали коллажная стилистика и блоки: по описанию кейса, они визуально упрощают восприятие информации. В ленте на планшетах и телефонах это не слайды одной карусели, а отдельные посты, но устроены они так же: на одной карточке вопрос «Как зацепить читателя с первого абзаца?» и рыболовный крючок, на другой тезис «Обозначьте проблему», на третьей советы для лида. Общая графика и цвет собирают их в серию.</p>
+<figure><img alt="Макеты постов Яндекс Дзена в ленте на двух планшетах и двух телефонах на синем фоне: карточка «Как зацепить читателя с первого абзаца?» с рыболовным крючком, карточка «5 советов, которые помогут написать хороший лид» и карточка «Обозначьте проблему»" decoding="async" height="990" loading="lazy" src="/img/1-5_11-b28c03f0-1720.webp" width="1720"/><figcaption>Яндекс Дзен: макеты постов в ленте.</figcaption></figure>
+<p>Серия держится на правилах, а не на настроении дизайнера. Это важно при объёме: за время работы над Дзеном команда сделала более 300 дизайнерских креативных постов.</p>
+<p class="art-key">Обложка продаёт обещание, остальные слайды его выполняют.<br/>Если обещание можно проверить глазами, читатель дойдёт до последнего слайда.</p>
+<h2 id="razmery-karuseli-vkontakte-i-v-telegram-cto-govo">Размеры карусели ВКонтакте и в Telegram: что говорят площадки</h2>
+<p>У карусели ВКонтакте и альбома в Telegram разные требования к размеру и числу слайдов. Таблица собрана по документации ВК, VK Рекламы и Telegram.</p>
+<div class="tablewrap art-compare-desktop"><table aria-label="Размеры карусели ВКонтакте и в Telegram: что говорят площадки" class="art-compare">
+<thead>
+<tr><th scope="col">Площадка и формат</th><th scope="col">Сколько слайдов</th><th scope="col">Размер и текст</th></tr>
+</thead>
+<tbody>
+<tr><td><span class="art-rowlab"><svg aria-hidden="true" class="art-doc-icon art-doc-icon--row" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 60 60"><path d="M8 12h44v26H27L15 49V38H8Z"></path><path d="M17 22h26M17 29h17"></path></svg><span>Запись ВКонтакте</span></span></td><td>До 10 фото и видео в записи</td><td>Размер слайда в описании метода не задан; изображения нестандартных размеров в карусели кадрируются автоматически (с 4 июня 2026)</td></tr>
+<tr><td><span class="art-rowlab"><svg aria-hidden="true" class="art-doc-icon art-doc-icon--row" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 60 60"><circle cx="30" cy="30" r="21"></circle><circle cx="30" cy="30" r="12"></circle><circle cx="30" cy="30" fill="currentColor" r="3"></circle></svg><span>Реклама в ВК, карусель для сообществ и сайтов</span></span></td><td>От 3 до 6 слайдов</td><td>Статичное 600×600 px; заголовок до 40, описание до 50 символов</td></tr>
+<tr><td><span class="art-rowlab"><svg aria-hidden="true" class="art-doc-icon art-doc-icon--row" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 60 60"><path d="m30 9 22 10-22 10L8 19Z"></path><path d="m8 30 22 10 22-10M8 41l22 10 22-10"></path></svg><span>Альбом в Telegram</span></span></td><td>До 10 фото и видео</td><td>Для ботов (Bot API): фото до 10 МБ, сумма сторон до 10 000 px. В приложении предел не указан</td></tr>
+</tbody>
+</table></div><div class="art-compare-mobile"><section class="art-compare-card"><p aria-level="3" class="art-compare-card__t" role="heading">Сколько слайдов</p><dl><dt>Запись ВКонтакте</dt><dd>До 10 фото и видео в записи</dd><dt>Реклама в ВК, карусель для сообществ и сайтов</dt><dd>От 3 до 6 слайдов</dd><dt>Альбом в Telegram</dt><dd>До 10 фото и видео</dd></dl></section><section class="art-compare-card"><p aria-level="3" class="art-compare-card__t" role="heading">Размер и текст</p><dl><dt>Запись ВКонтакте</dt><dd>Размер слайда в описании метода не задан; изображения нестандартных размеров в карусели кадрируются автоматически (с 4 июня 2026)</dd><dt>Реклама в ВК, карусель для сообществ и сайтов</dt><dd>Статичное 600×600 px; заголовок до 40, описание до 50 символов</dd><dt>Альбом в Telegram</dt><dd>Для ботов (Bot API): фото до 10 МБ, сумма сторон до 10 000 px. В приложении предел не указан</dd></dl></section></div>
+<p>На странице метода wall.post сказано, что после обновления методов 4 июня 2026 года изображения нестандартных размеров в карусели кадрируются автоматически, а для ручной обрезки есть параметр photo_attachments_crop. Какие размеры считаются стандартными, ВК не называет. Поэтому мы советуем квадрат 1:1, а вертикаль 4:5 сначала проверить на пробной записи и посмотреть превью серии перед публикацией.</p>
+<p>Для рекламной карусели (вариант для сообществ и сайтов) справка называет безопасные зоны: 10% сверху и 10% по бокам под элементы переключения слайдов. Из требований к файлу там указан только размер 600×600 px: форматы и требования к другим типам рекламных каруселей уточните в кабинете. Источники: <a href="https://ads.vk.ru/news/rasshiryaem-obekty-prodvizheniya-format-karusel" rel="noopener">новость VK Рекламы от 27.03.2025 ↗</a> и <a href="https://ads.vk.ru/help/features/formats" rel="noopener">справка по форматам ↗</a>.</p>
+<p>По Telegram документация задаёт предельные значения. Максимум в альбоме — 10 элементов (<a href="https://core.telegram.org/api/files" rel="noopener">core.telegram.org/api/files ↗</a>), а метод отправки группы медиа в Bot API принимает от 2 до 10 элементов. Для отправки фото ботом указано: до 10 МБ, сумма ширины и высоты до 10 000 px, соотношение сторон не больше 20 (<a href="https://core.telegram.org/bots/api" rel="noopener">Bot API ↗</a>).</p>
+<p>Для записи советуем исходник 1080×1080 px (квадрат): это рекомендация студии, ВК и Telegram такого размера не требуют. Для Vesta Bank мы подготовили множество ресайзов, и банк провёл с ними A/B-тестирование на разных площадках.</p>
+<figure class="art-ill art-ill--square-trim"><img alt="Квадратный и вертикальный листы с одной композицией, рука ножом по линейке подрезает вертикальный до квадрата" decoding="async" height="840" loading="lazy" src="/img/square-trim-1172c4f5-1920.webp" width="1920"/></figure>
+<p class="art-key">Для записи площадки называют лимиты, но не формат слайда.<br/>Серию делают квадратом 1:1, а вертикаль 4:5 сначала проверяют на пробном посте.</p>
+<h2 id="setka-i-srifty-edinyj-stil-na-vseh-slajdah">Сетка и шрифты: единый стиль на всех слайдах</h2>
+<p>Единый стиль серии держат четыре вещи. Если они заданы заранее, слайд собирается из готовых слотов.</p>
+<ul class="art-dots">
+<li>Сетка и поля: где стоит заголовок, где подпись, какой отступ от края. Поля учитывают безопасную зону под элементы площадки.</li>
+<li>Шрифтовая пара: один шрифт для заголовков, один для текста и фиксированные кегли.</li>
+<li>Цвета: фон, акцент и цвет текста. Для серии хватает трёх-четырёх.</li>
+<li>Фирменная форма или приём, которые повторяются на каждом слайде.</li>
+</ul>
+<figure class="art-ill art-ill--type-frame"><img alt="Руки расставляют чёрные блоки по ячейкам наборной рамы, рядом стопка квадратных оттисков с той же раскладкой" decoding="async" height="840" loading="lazy" src="/img/type-frame-ab116f27-1920.webp" width="1920"/></figure>
+<p>Приём может быть простым. У канала «Дзен, что нового» сюжеты обложек разные, а приём один: на цветных фонах стоят вырезанные фото с белой кромкой, и четырёхконечная звезда повторяется на обложках и в иллюстрациях (<a href="/portfolio/dzen-chto-novogo">кейс</a>). В слайдах роль такого приёма играет повторяющаяся форма или элемент.</p>
+<div class="art-case" data-case="azbuka-vkusa">
+<h3>«Азбука Вкуса»: овал как форма стиля</h3>
+<p>Когда макетов сотни, форма держит стиль надёжнее, чем договорённость «делаем красиво».</p>
+<ul class="art-dots">
+<li>За 8 месяцев работы с брендом сделали свыше 200 креативов для соцсетей и блога.</li>
+<li>Стиль соцсетей разработали вместе с дизайн-командой «Азбуки Вкуса» на овальных формах: они отражают мягкость и лаконичность бренда.</li>
+<li>В основу визуала легли актуальные цветовые сочетания и подобранный нами фотоконтент.</li>
+<li>Как стиль устроен целиком, разобрано в статье <a href="/blog/firmennyj-stil-primery">«Примеры фирменного стиля»</a>.</li>
+</ul>
+</div>
+<aside class="art-cta-in"><p>Нужны шаблоны каруселей под ваш стиль? Расскажите в брифе, где публикуете и сколько постов в месяц делаете, и мы предложим состав шаблонов.</p><a class="art-btn art-btn--inline" href="/brif">заполнить бриф <span class="art-arrow" aria-hidden="true">↗</span></a></aside>
+<h2 id="listanie-kak-sdelat-perehody-mejdu-slajdami">Листание: как сделать переходы между слайдами</h2>
+<p>Листание держится на приёме, который связывает соседние слайды: графическом или смысловом.</p>
+<div class="art-split">
+<div>
+<p>Графические приёмы работают без текста.</p>
+<ul class="art-dots">
+<li>Линия или форма, которая пересекает край слайда и продолжается на следующем.</li>
+<li>Номер слайда и стрелка, которая показывает, что дальше есть ещё.</li>
+<li>Общий фон, который меняется от слайда к слайду.</li>
+</ul>
+<p>Смысловой приём — незаконченная мысль: слайд обещает продолжение и не раскрывает его.</p>
+</div>
+<figure><img alt="Квадратный макет Азбуки Вкуса: тёмно-зелёное поле с заголовком «Рыбы дальних морей», стрелка вправо, номер 1 в углу и три овала с морепродуктами, правый овал обрезан краем" decoding="async" height="840" loading="lazy" src="/img/azb14-62ec638c-840.webp" width="840"/><figcaption>«Азбука Вкуса»: овалы уходят за правый край.</figcaption></figure>
+</div>
+<p>В этом макете «Азбуки Вкуса» есть два приёма из списка: овалы уходят за правый край, а в углу стоит номер и под заголовком стрелка вправо. Так можно построить серию: правый овал первого слайда станет левым на втором. При нарезке широкой картинки на слайды сдвигайте текст от границ, иначе линия разреза пройдёт по словам. У вертикального формата сторис свои безопасные зоны и свой шаблон, это отдельная тема.</p>
+<figure class="art-ill art-ill--swipe-row"><img alt="Ряд из шести одинаковых квадратных карточек скользит влево, одна толстая чёрная лента проходит через все карточки, большой палец давит на последнюю" decoding="async" height="840" loading="lazy" src="/img/swipe-row-0ceb853e-1920.webp" width="1920"/></figure>
+<h2 id="sablon-karuseli-cto-zafiksirovat-ctoby-delat-b">Шаблон карусели: что зафиксировать, чтобы делать быстро</h2>
+<p>Шаблон превращает карусель из рисунка в конструктор. Советуем зафиксировать пять вещей и собрать их в один файл с исходниками.</p>
+<div class="art-split"><div>
+<ul class="art-checks">
+<li>Типы слайдов: обложка, текстовый, с цитатой, с фото, вывод, призыв.</li>
+<li>Сетка и поля для каждого типа с учётом безопасной зоны площадки.</li>
+<li>Шрифты, кегли и цвета с правилами: что допускается, а что нет.</li>
+<li>Правила для фото: обрезка, подложка под текст, число людей в кадре.</li>
+<li>Количество слайдов и правило, когда серия делится на два поста.</li>
+</ul>
+<p>Шаблон проверяют на живых постах. Серия из трёх-пяти постов покажет его слабые места раньше, чем выйдет вся рубрика: смотрите, где обрезается текст, где не хватает полей и на каком слайде читатель перестаёт листать.</p>
+</div><figure class="art-ill art-ill--ice-tray"><img alt="Рука наливает воду из кувшина в форму для льда: пять из шести квадратных ячеек уже заполнены до одного уровня" decoding="async" height="1400" loading="lazy" src="/img/ice-tray-2048791f-1120.webp" width="1120"/></figure></div>
+<div class="art-case" data-case="kingsland">
+<h3>Kingsland: сначала тестовый этап, потом боевой</h3>
+<p>В проекте Kingsland проверку на живой аудитории заложили в план работы.</p>
+<ul class="art-dots">
+<li>Проект разделили на два этапа с кодовыми названиями «тестовый» и «боевой».</li>
+<li>Клиенту предложили четыре концепции, чтобы выявить самый конверсионный дизайн.</li>
+<li>После первого этапа изучили, какой контент нашёл наибольший отклик у подписчиков, и сделали финальный апдейт рекламных макетов.</li>
+<li>Подробнее о процессе — в статье <a href="/blog/kak-vybrat-brendingovoe-agentstvo">о выборе команды для брендинга</a>.</li>
+</ul>
+</div>
+<h2 id="osibki-karuselej-iz-za-kotoryh-seriu-ne-dolistyv">Ошибки каруселей, из-за которых серию не долистывают</h2>
+<p>Эти ошибки лучше найти до публикации. Проверьте серию по списку на телефоне: на мониторе слабые места не видны.</p>
+<div class="art-split"><div>
+<ul class="art-checks">
+<li>На обложке нет обещания: только название рубрики или логотип.</li>
+<li>Слайды разного формата: картинка прыгает, и серию неприятно листать.</li>
+<li>Текст на слайде длиннее трёх-четырёх строк и набран мелко.</li>
+<li>Важное стоит у края и закрывается элементами площадки: в рекламной карусели ВК под них отведено по 10% сверху и сбоку.</li>
+<li>Заголовок рекламной карточки длиннее 40 символов или описание длиннее 50: это лимиты формата.</li>
+<li>В серии больше 10 слайдов: это лимит записи ВК и альбома Telegram.</li>
+</ul>
+</div><figure class="art-ill art-ill--ten-limit"><img alt="Стопка из десяти одинаковых квадратных карточек, скреплённая большим зажимом, одиннадцатая карточка отлетает в сторону" decoding="async" height="1400" loading="lazy" src="/img/ten-limit-c791a90c-1120.webp" width="1120"/></figure></div>
+<p>У всех этих ошибок одна причина: серию делали как набор картинок, а не как систему слайдов. Систему ценят на длинной дистанции: проект ресторана SOUS мы вели больше года, и единая концепция позволила заведению держать одну стилистику на разных площадках.</p>
+<h2 id="kogda-zakazat-sablony-karuselej-u-studii">Когда заказать шаблоны каруселей у студии</h2>
+<p>Заказывать шаблоны имеет смысл, если карусели нужны регулярно, а команда делает их по-разному. Тогда сначала собирают визуальную концепцию и шаблоны, а потом по ним выпускают макеты.</p>
+<p>У нас концепция и шаблоны для соцсетей обычно занимают 2–3 недели, дальше идёт ежемесячная работа по контент-плану. Шаблоны постов, каруселей и сторис входят в услугу <a href="/uslugi/dizajn-dlya-smm">«Дизайн для SMM»</a>. Если стиля у бренда ещё нет, начните с <a href="/uslugi/firmennyj-stil">фирменного стиля</a>: как оформляют правила, показано в статье <a href="/blog/brendbuk-gajdlajn-logobuk-raznica">про брендбук, гайдлайн и логобук</a>. Порядок оформления сообщества, к которому карусели выходят в ленте, разобран в статье про <a href="/blog/oformlenie-gruppy-vkontakte">оформление группы ВКонтакте</a>.</p>
+
+      </div>
+    </div>
+
+    
+    <section class="art-faq art-section" aria-labelledby="art-faq-h">
+      <div class="art-faq-aside"><h2 class="art-title" id="art-faq-h">Частые вопросы</h2></div>
+      <div class="art-dialog">
+        <details open><summary>Как сделать карусель в телеграме?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">Соберите до 10 изображений или видео в одном сообщении: Telegram покажет их как альбом. Предел в 10 элементов указан в документации Telegram; чтобы серия читалась, сделайте слайды одного формата и проверьте первый кадр на телефоне.</div></details><details><summary>Как сделать карусель ВКонтакте?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">В обычной записи сообщества можно прикрепить до 10 фото и видео: так собирают карусель-серию. Рекламную карусель создают в кабинете VK Рекламы: от 3 до 6 слайдов, у каждого заголовок до 40 символов.</div></details><details><summary>Какой размер карусели в ВК и Telegram?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">В рекламной карусели ВК каждая карточка — статичное изображение 600×600 пикселей. Для записи и альбома Telegram документация размер слайда не называет. Советуем держать один формат на всю серию, лучше квадрат 1:1; вертикаль 4:5 сначала проверьте на пробном посте, потому что ВК автоматически кадрирует изображения нестандартных размеров в карусели.</div></details><details><summary>Сколько слайдов делать в карусели?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">Столько, сколько мыслей в серии, но не больше лимита: 10 в записи ВК и в альбоме Telegram, 6 в рекламной карусели ВК, где слайдов должно быть не меньше трёх. Если мыслей больше, разбейте серию на два поста.</div></details><details><summary>Как оформить карусель в Telegram?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">На первом слайде заголовок с обещанием, на остальных одна сетка и один набор шрифтов. Подпись к альбому показывается, если она задана ровно у одной фотографии, поэтому текст поста лучше вынести в подпись к первому кадру.</div></details><details><summary>Чем карусель отличается от поста с одной картинкой?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">Карусель нужна, когда мысль не помещается в один экран: инструкция по шагам, подборка, разбор кейса. Одной картинки хватает для анонса, цитаты или одного факта.</div></details>
+      </div>
+    </section>
+    
+
+    
+    <aside class="art-author art-section" aria-label="Автор статьи">
+      <img src="/img/mikhail-solodin-bw-2b06b88b-480.webp" alt="Михаил Солодин" class="art-avatar" loading="lazy" decoding="async" width="480" height="480" sizes="72px">
+      <div class="art-bio"><p class="art-byline">автор</p><a class="art-name" href="/about">Михаил Солодин</a><p>Основатель и CEO Balance Buro</p></div>
+    </aside>
+    
+
+    
+    <section class="art-section art-cases" aria-labelledby="art-cases-h">
+      <h2 class="art-title" id="art-cases-h">Посмотрите <span>наши проекты</span></h2>
+      <div class="art-grid art-grid--6">
+        <a class="art-case" href="/portfolio/azbuka-vkusa"><div class="art-case-img"><img src="/img/4-ca722675-1440.webp" alt="Азбука вкуса" loading="lazy" decoding="async" width="1440" height="1000" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/4-ca722675-640.webp 640w, /img/4-ca722675-1280.webp 1280w, /img/4-ca722675-1440.webp 1440w"></div><div class="art-case-copy"><h3>Азбука вкуса</h3><span class="art-arrow" aria-hidden="true">↗</span><p>дизайн для smm, моушн</p></div></a><a class="art-case" href="/portfolio/yandex-dzen"><div class="art-case-img"><img src="/img/3-f72600e5-1120.webp" alt="Яндекс Дзен" loading="lazy" decoding="async" width="1120" height="1440" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/3-f72600e5-640.webp 640w, /img/3-f72600e5-1120.webp 1120w"></div><div class="art-case-copy"><h3>Яндекс Дзен</h3><span class="art-arrow" aria-hidden="true">↗</span><p>креативная концепция, дизайн, моушн</p></div></a><a class="art-case" href="/portfolio/vestabank"><div class="art-case-img"><img src="/img/9-719e595f-1440.webp" alt="Веста Банк" loading="lazy" decoding="async" width="1440" height="1000" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/9-719e595f-640.webp 640w, /img/9-719e595f-1280.webp 1280w, /img/9-719e595f-1440.webp 1440w"></div><div class="art-case-copy"><h3>Веста Банк</h3><span class="art-arrow" aria-hidden="true">↗</span><p>дизайн для smm</p></div></a><a class="art-case" href="/portfolio/dzen-chto-novogo"><div class="art-case-img"><img src="/img/8-7adc6f9e-1440.webp" alt="Дзен: «Что нового»" loading="lazy" decoding="async" width="1440" height="1000" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/8-7adc6f9e-640.webp 640w, /img/8-7adc6f9e-1280.webp 1280w, /img/8-7adc6f9e-1440.webp 1440w"></div><div class="art-case-copy"><h3>Дзен: «Что нового»</h3><span class="art-arrow" aria-hidden="true">↗</span><p>дизайн</p></div></a><a class="art-case" href="/portfolio/sous"><div class="art-case-img"><img src="/img/12-926558e8-1440.webp" alt="Ресторан Sous" loading="lazy" decoding="async" width="1440" height="1000" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/12-926558e8-640.webp 640w, /img/12-926558e8-1280.webp 1280w, /img/12-926558e8-1440.webp 1440w"></div><div class="art-case-copy"><h3>Ресторан Sous</h3><span class="art-arrow" aria-hidden="true">↗</span><p>дизайн, продакшн</p></div></a><a class="art-case" href="/portfolio/kingsland"><div class="art-case-img"><img src="/img/10-b545119d-1120.webp" alt="Kingsland" loading="lazy" decoding="async" width="1120" height="1440" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/10-b545119d-640.webp 640w, /img/10-b545119d-1120.webp 1120w"></div><div class="art-case-copy"><h3>Kingsland</h3><span class="art-arrow" aria-hidden="true">↗</span><p>дизайн для smm, моушн</p></div></a>
+      </div>
+    </section>
+    
+
+    
+    <section class="art-section art-related" aria-labelledby="art-related-h">
+      <h2 class="art-title" id="art-related-h">Почитайте <span>ещё наши статьи</span></h2>
+      <div class="art-related__list">
+        <a class="art-row" href="/blog/oformlenie-gruppy-vkontakte"><div class="art-thumb" aria-hidden="true"><img src="/img/oformlenie-gruppy-vkontakte-9b3c610d-1600.webp" alt="" loading="lazy" decoding="async" width="1600" height="900" sizes="(max-width:599px) 96px, 160px" srcset="/img/oformlenie-gruppy-vkontakte-9b3c610d-640.webp 640w, /img/oformlenie-gruppy-vkontakte-9b3c610d-1280.webp 1280w, /img/oformlenie-gruppy-vkontakte-9b3c610d-1600.webp 1600w"></div><div class="art-related-copy"><h3>Оформление группы ВКонтакте для бизнеса: что сделать и в каком порядке</h3><time datetime="2026-12-11">11 декабря 2026</time></div><span class="art-arrow" aria-hidden="true">↗</span></a><a class="art-row" href="/blog/firmennyj-stil-primery"><div class="art-thumb" aria-hidden="true"><img src="/img/firmennyj-stil-primery-d5e9805a-1600.webp" alt="" loading="lazy" decoding="async" width="1600" height="900" sizes="(max-width:599px) 96px, 160px" srcset="/img/firmennyj-stil-primery-d5e9805a-640.webp 640w, /img/firmennyj-stil-primery-d5e9805a-1280.webp 1280w, /img/firmennyj-stil-primery-d5e9805a-1600.webp 1600w"></div><div class="art-related-copy"><h3>Фирменный стиль: примеры и разбор по элементам</h3><time datetime="2026-11-24">24 ноября 2026</time></div><span class="art-arrow" aria-hidden="true">↗</span></a><a class="art-row" href="/blog/chto-takoe-ajdentika"><div class="art-thumb" aria-hidden="true"><img src="/img/chto-takoe-ajdentika-a5e0618c-1600.webp" alt="" loading="lazy" decoding="async" width="1600" height="900" sizes="(max-width:599px) 96px, 160px" srcset="/img/chto-takoe-ajdentika-a5e0618c-640.webp 640w, /img/chto-takoe-ajdentika-a5e0618c-1280.webp 1280w, /img/chto-takoe-ajdentika-a5e0618c-1600.webp 1600w"></div><div class="art-related-copy"><h3>Что такое айдентика и чем она отличается от фирменного стиля</h3><time datetime="2026-12-02">2 декабря 2026</time></div><span class="art-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    
+
+    <aside class="art-cta art-section" aria-label="Обсудить проект">
+      <div class="bb-drop bb-drop--cta" aria-hidden="true"></div>
+      <p class="art-cta-title">Ответим очень быстро.<br>Смета — после брифа.</p>
+      <div class="art-cta-btns">
+        <a class="art-btn art-btn--dark" href="/brif">заполнить бриф <span class="art-arrow" aria-hidden="true">↗</span></a>
+        <a class="art-btn art-btn--outline" href="https://t.me/Misolodin" target="_blank" rel="noopener">написать в&nbsp;Telegram <span class="art-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+  </article>
+</div>
+<script>(()=>{const ap=document.querySelector(".art-page"),al=[...ap.querySelectorAll(".art-toc a")];const ai=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)al.forEach(a=>{if(a.hash==="#"+e.target.id)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")})}),{rootMargin:"-12% 0px -70% 0px"});ap.querySelectorAll(".art-body h2").forEach(h=>ai.observe(h));})();</script>
+
+</main>
+<footer>
+  <section class="foot" aria-label="Связаться с нами">
+    <div class="marquee" aria-hidden="true"><span>давайте работать вместе / давайте работать вместе / давайте работать вместе / давайте работать вместе / </span><span>давайте работать вместе / давайте работать вместе / давайте работать вместе / давайте работать вместе / </span></div>
+    <div class="wrap">
+      <div class="foot__grid">
+        <div><span class="foot__k">классика</span><a class="foot__big foot__mail" href="mailto:info@balanceburo.ru">info@balanceburo.ru</a></div>
+        <div><span class="foot__k">чат</span><a class="foot__big foot__tg" href="https://t.me/Misolodin" rel="noopener">telegram</a></div>
+        <div><span class="foot__k">обратная связь</span>
+          <form class="qform" data-lead="footer" novalidate>
+            <label class="visually-hidden" for="q-contact">E-mail или телефон</label>
+            <input id="q-contact" name="contact" type="text" placeholder="e-mail / номер" autocomplete="email" required minlength="5">
+            <span class="hp"><input name="website" tabindex="-1" autocomplete="off"></span>
+            <button type="submit" aria-label="Отправить">→</button>
+          </form>
+          <div class="qform__ok" role="status"></div>
+        </div>
+      </div>
+      <div class="foot__row2">
+        <div><p class="foot__tag">ТЗ — ваше, идеи — наши, восхищение — всех остальных</p><a class="btn" href="/brif">заполнить бриф</a></div>
+        <div class="foot__cols">
+          <div><span class="foot__k">навигация</span><ul><li><a href="/about">агентство</a></li><li><a href="/portfolio">проекты</a></li><li><a href="/uslugi">услуги</a></li><li><a href="/blog">блог</a></li></ul></div>
+          <div><span class="foot__k">офисы</span><ul><li>воронеж</li><li>москва</li></ul></div>
+        </div>
+        <div class="foot__up"><span>вверх</span><a href="#main" aria-label="Наверх">↑</a></div>
+      </div>
+    </div>
+  </section>
+  <div class="legal">
+    <div class="legal__brand"><b>BALANCE/BURO</b><span class="sub">CREATIVE AGENCY</span></div>
+    <div class="legal__mid">дизайн для smm, брендинг, продакшн, моушн, веб-дизайн<br><a href="/privacy">политика обработки персональных данных</a></div>
+    <div class="legal__req">ИП Солодин Михаил Дмитриевич<br>ИНН 366523952001 · ОГРНИП 318366800107819<br>© 2026 все права защищены</div>
+  </div>
+</footer>
+<div class="cta-bar"><a class="btn btn--light" href="/brif">обсудить проект</a><a class="btn btn--ghost" href="https://t.me/Misolodin" target="_blank" rel="noopener">Telegram</a></div>
+<aside class="cookie-banner" data-cookie-banner aria-label="Cookie" hidden><p>Мы используем cookie, чтобы сайт работал и&nbsp;мы понимали, что улучшить. Подробнее в&nbsp;<a href="/privacy">политике</a>.</p><button class="svc-btn" type="button" data-cookie-accept><span>Хорошо</span><span class="sv19" aria-hidden="true">↗</span></button></aside>
+<script src="/assets/js/motion.js?v=202612211000" defer></script>
+<script src="/assets/js/site.js?v=202612211000" defer></script>
+</body>
+</html>
