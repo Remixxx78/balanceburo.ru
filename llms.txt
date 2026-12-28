@@ -32,6 +32,7 @@
 - [Бизонт — брендинг, дизайн](https://balanceburo.ru/portfolio/bizont)
 
 ## Статьи
+- [Оформление телеграм-канала для бизнеса: от аватара до шаблона постов](https://balanceburo.ru/blog/oformlenie-telegram-kanala)
 - [Дизайн мероприятий: айдентика, афиши, мерч и навигация](https://balanceburo.ru/blog/dizajn-meropriyatiya)
 - [Виды логотипов: чем отличаются и какой подойдёт бизнесу](https://balanceburo.ru/blog/vidy-logotipov)
 - [Дизайн карусели для ВК и Telegram: структура, сетка и ошибки](https://balanceburo.ru/blog/dizajn-karuseli)

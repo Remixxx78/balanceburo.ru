@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3A2nK0nFW4GdRJjjDAev51xmZ31mV0LpLcAmsMuo19U=' 'sha256-MOYSTOyMmgB4ydDl/zl3+vvwb1OvGmgyCpMioO01FwQ=' 'sha256-b5jjVFfHSflU2TTf+WTAGnOb2ffhgLZjj7OX6we2IvE=' 'sha256-j3tg/cCEqrt02o2p1fNLX6/Lye2WElvX/IZFKz0qJTc=' 'sha256-z3d1g60TJ9oQlj3fXf1E6SUsPNlrEXy/dzOsDwM4fVI=' https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; connect-src 'self' https://balanceburo-forms.solodin-sites.workers.dev https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com wss://mc.yandex.ru wss://mc.yandex.com wss://mc.webvisor.com wss://mc.webvisor.org https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src 'self' data: blob: https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://i.vimeocdn.com; frame-src https://player.vimeo.com blob: https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com; child-src blob: https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://mc.webvisor.org https://mc.webvisor.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://balanceburo-forms.solodin-sites.workers.dev; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Оформление телеграм-канала: аватар, закреп, посты — Balance Buro</title>
+<meta name="description" content="Оформление телеграм-канала по шагам: аватар, описание, закреп, обложка профиля и шаблон постов. Лимиты Telegram, ошибки и пример «Дзен, что нового».">
+<link rel="canonical" href="https://balanceburo.ru/blog/oformlenie-telegram-kanala">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-28"><meta property="article:modified_time" content="2026-12-28">
+<meta property="og:site_name" content="Balance Buro">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Оформление телеграм-канала: аватар, закреп, посты — Balance Buro">
+<meta property="og:description" content="Оформление телеграм-канала по шагам: аватар, описание, закреп, обложка профиля и шаблон постов. Лимиты Telegram, ошибки и пример «Дзен, что нового».">
+<meta property="og:url" content="https://balanceburo.ru/blog/oformlenie-telegram-kanala">
+<meta property="og:image" content="https://balanceburo.ru/img/og-2a846e6cc.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Оформление телеграм-канала: аватар, закреп, посты — Balance Buro">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {
+  font-family: 'InterBB';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-cyrillic-ext.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'InterBB';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'InterBB';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'InterBB';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}/* Inter Italic, Google Fonts / rsms, SIL OFL 1.1. Locally hosted. */
+@font-face {
+  font-family: 'InterBBItalic';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-cyrillic-ext-italic.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'InterBBItalic';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-cyrillic-italic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'InterBBItalic';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-latin-ext-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'InterBBItalic';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/inter-latin-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<link rel="stylesheet" href="/assets/css/site.css?v=202612281000">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://balanceburo.ru/#org","@type":"ProfessionalService","address":[{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Москва","postalCode":"121170","streetAddress":"ул. Дениса Давыдова, 7"},{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Воронеж","streetAddress":"ул. Арсенальная, 3"}],"alternateName":["Баланс Бюро","BALANCE/BURO"],"areaServed":[{"@type":"City","name":"Москва"},{"@type":"City","name":"Санкт-Петербург"},{"@type":"Country","name":"Россия"}],"contactPoint":{"@type":"ContactPoint","areaServed":"RU","availableLanguage":["ru","en"],"contactType":"sales","email":"info@balanceburo.ru","url":"https://t.me/Misolodin"},"description":"Дизайн-студия и креативное агентство: дизайн для SMM, брендинг и фирменный стиль, моушн-дизайн и 3D, фото- и видеопродакшн, веб-дизайн.","email":"info@balanceburo.ru","founder":{"@id":"https://balanceburo.ru/about#mikhail","@type":"Person","name":"Михаил Солодин","sameAs":["https://michaelsolodin.com/"],"url":"https://balanceburo.ru/about"},"image":"https://balanceburo.ru/assets/img/logo-512.png","knowsAbout":["дизайн для SMM","фирменный стиль","брендинг","разработка логотипа","моушн-дизайн","3D-графика","видеопродакшн","веб-дизайн","креативная концепция"],"legalName":"ИП Солодин Михаил Дмитриевич","logo":{"@type":"ImageObject","height":512,"url":"https://balanceburo.ru/assets/img/logo-512.png","width":512},"name":"Balance Buro","sameAs":["https://t.me/Misolodin","https://vk.com/balanceburo","https://ruward.ru/catalog/balanceburo-ru/"],"url":"https://balanceburo.ru/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://balanceburo.ru/","name":"Главная","position":1},{"@type":"ListItem","item":"https://balanceburo.ru/blog","name":"Блог","position":2},{"@type":"ListItem","item":"https://balanceburo.ru/blog/oformlenie-telegram-kanala","name":"Оформление телеграм-канала","position":3}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@id":"https://balanceburo.ru/about#mikhail","@type":"Person","jobTitle":"основатель и CEO Balance Buro","name":"Михаил Солодин","sameAs":["https://michaelsolodin.com/"],"url":"https://balanceburo.ru/about"},"dateModified":"2026-12-28","datePublished":"2026-12-28","description":"Оформление телеграм-канала по шагам: аватар, описание, закреп, обложка профиля и шаблон постов. Лимиты Telegram, ошибки и пример «Дзен, что нового».","headline":"Оформление телеграм-канала для бизнеса: от аватара до шаблона постов","image":"https://balanceburo.ru/img/og-2a846e6cc.jpg","inLanguage":"ru","mainEntityOfPage":"https://balanceburo.ru/blog/oformlenie-telegram-kanala","publisher":{"@id":"https://balanceburo.ru/#org"},"url":"https://balanceburo.ru/blog/oformlenie-telegram-kanala","wordCount":1647}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Задайте название, загрузите аватар, заполните описание, закрепите сообщение с навигацией, настройте профиль и публикуйте посты по одному шаблону."},"name":"Как оформить телеграм-канал?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Загрузите квадрат от 1024×1024 px: размер аватара Telegram в документации не называет, это рекомендация студии. Проверьте на телефоне, как знак выглядит в списке чатов."},"name":"Какой размер аватарки для телеграм-канала?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Размера обложки в документации Telegram нет: профиль канала оформляют цветом, логотипом и обоями. Для картинок к постам советуем один формат на весь канал, например квадрат 1:1 или горизонталь 16:9: это рекомендация студии."},"name":"Какой размер обложки телеграм-канала?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Ответьте на три вопроса: чей канал, о чём он и что подписчик получит. Длина описания — до 255 знаков: общие фразы вроде «всё о бизнесе» лучше заменить конкретикой."},"name":"Что писать в описании телеграм-канала?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Приветствие в одну фразу, рубрики со ссылками на посты и контакт для связи. Обновляйте закреп, когда меняются рубрики или формат канала."},"name":"Что должно быть в закрепе канала?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Выберите два-три приёма из встроенного форматирования Telegram и применяйте их во всех постах: например, жирный заголовок и цитату для вывода. Для постов с картинкой зафиксируйте сетку обложки, шрифт и цвет."},"name":"Как сделать красивое оформление постов в телеграме?"}]}</script>
+
+<script>
+/* Свои визиты не считаем (Михаил 18.11: «заходы из США — наши»): открыть сайт один раз с ?own=1 на каждом устройстве —
+   счётчики на нём больше не грузятся (localStorage bb-own), ?own=0 — снять. Автотесты (navigator.webdriver) и чужие хосты (localhost, превью, копии сайта) — тоже не считаем. */
+(function(){var o=false;try{var q=/[?&]own=([01])/.exec(location.search);if(q)localStorage.setItem('bb-own',q[1]);o=localStorage.getItem('bb-own')==='1';}catch(e){}var h='balanceburo.ru',n=location.hostname;window.BB_OWN=o||navigator.webdriver===true||(n!==h&&n.slice(-h.length-1)!=='.'+h);})();
+/* P1-8 (18.11): счётчики грузим после load — не делят канал с заголовком и обложкой на мобильном (LCP). */
+window.bbLate=function(f){if(document.readyState==='complete')setTimeout(f,0);else addEventListener('load',function(){setTimeout(f,0);});};
+</script>
+<script>
+window.YM_ID=52077393;window.YM_IDS=[52077393];
+if(!window.BB_OWN){window.ym=window.ym||function(){(ym.a=ym.a||[]).push(arguments)};ym.l=1*new Date();bbLate(function(){var k=document.createElement("script");k.async=1;k.src="https://mc.yandex.ru/metrika/tag.js";document.head.appendChild(k);});
+window.YM_IDS.forEach(function(id){ym(id,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});});}
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+if(!window.BB_OWN){gtag('js',new Date());gtag('config','G-SJNGBJY67E');bbLate(function(){var g=document.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id=G-SJNGBJY67E';document.head.appendChild(g);});}</script>
+<script>window.BB_FORM_ENDPOINT="https://balanceburo-forms.solodin-sites.workers.dev";</script>
+</head>
+<body class="">
+<a class="visually-hidden" href="#main">Перейти к содержимому</a>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__logo" href="/">BALANCE/BURO</a>
+    <a class="hdr__mid" href="/contacts">контакты</a>
+    <button class="hdr__menu" type="button" data-menu-open aria-controls="menu" aria-expanded="false">меню
+      <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M0 1h14M0 6h14M0 11h14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true" role="dialog" aria-label="Меню">
+  <div class="menu__top"><a href="/" style="text-decoration:none;font-size:14px">BALANCE/BURO</a><button class="menu__close" type="button" data-menu-close>закрыть ✕</button></div>
+  <nav class="menu__nav" aria-label="Основное меню">
+    <a href="/">главная</a><a href="/portfolio">проекты</a><a href="/about">агентство</a><a href="/uslugi">услуги</a><a href="/blog">блог</a><a href="/contacts">контакты</a>
+  </nav>
+  <div class="menu__foot">
+    <a href="mailto:info@balanceburo.ru">info@balanceburo.ru</a>
+    <a href="https://t.me/Misolodin" rel="noopener">написать в Telegram</a>
+    <a href="/assets/balanceburo-presentation.pdf" data-pdf rel="noopener" target="_blank">скачать презентацию в pdf (5 мб)</a>
+    <a href="/brif">заполнить бриф онлайн</a>
+  </div>
+</div>
+<main id="main">
+
+
+<div class="art-page art-theme-sky wrap">
+  <nav class="crumbs art-crumbs" aria-label="Хлебные крошки"><a href="/">Главная</a> / <a href="/blog">Блог</a> / <span aria-current="page">Оформление телеграм-канала</span></nav>
+  <article>
+    <header class="art-hero">
+      <h1>Оформление телеграм-канала для бизнеса: от аватара до шаблона постов</h1>
+      <div class="art-intro">
+        <div class="art-meta">
+          <time datetime="2026-12-28">28 декабря 2026</time>
+          
+          <span class="art-minutes"><svg viewBox="0 0 32 40" aria-hidden="true"><path d="m5 3 22-1M5 37l22 1M7 4q0 10 9 16Q6 26 7 36m18-32q0 10-9 16 10 6 9 16M11 9l10 1-5 7Zm-1 23 6-8 7 8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>9 мин <small>чтения</small></span></span>
+        </div>
+        <div class="art-lead-wrap"><p class="art-lead">Оформление телеграм-канала: аватар, описание, закреп и шаблон постов в одном стиле бренда.</p><p class="art-lead-by">Рассказывает агентство Balance Buro</p></div>
+      </div>
+      <div class="art-hero-details">
+      <ul class="art-lead-points art-dots" aria-label="Короткий ответ"><li><em>Аватар</em> — это знак бренда в миниатюре: в списке чатов и в поиске крупный знак читается лучше, чем надпись.</li><li><em>Описание</em> — это короткий текст до 255 знаков: в нём сказано, чей канал, о чём он и что подписчик получит.</li><li><em>Закреп</em> — это сообщение над лентой: в нём приветствие, навигация по рубрикам и контакт, без рекламы всего сразу.</li><li><em>Шаблон постов</em> — это сетка, шрифты и цвета, по которым собирают каждую публикацию, чтобы лента выглядела как один бренд.</li></ul>
+      <div class="art-cover"><img src="/img/oformlenie-telegram-kanala-2a846e6c-1600.webp" alt="Оформление телеграм-канала для бизнеса: от аватара до шаблона постов" fetchpriority="high" decoding="async" width="1600" height="900" sizes="(max-width:700px) calc(100vw - 48px), (max-width:1440px) 46vw, 656px" srcset="/img/oformlenie-telegram-kanala-2a846e6c-640.webp 640w, /img/oformlenie-telegram-kanala-2a846e6c-1280.webp 1280w, /img/oformlenie-telegram-kanala-2a846e6c-1600.webp 1600w"></div>
+      </div>
+    </header>
+
+    <div class="art-reading">
+      
+      <aside class="art-toc" aria-label="Содержание статьи">
+        <nav class="art-toc-wide" aria-label="Содержание"><p>Содержание</p><ol><li><a href="#cto-vhodit-v-oformlenie-telegram-kanala"><span aria-hidden="true">01</span>Что входит в оформление телеграм-канала</a></li><li><a href="#limity-telegram-dla-kanala-cto-nazvano-v-dokumen"><span aria-hidden="true">02</span>Лимиты Telegram для канала: что названо в документации</a></li><li><a href="#avatarka-dla-telegram-kanala-i-nazvanie-kak-cita"><span aria-hidden="true">03</span>Аватарка для телеграм-канала и название: как читаются в списке чатов</a></li><li><a href="#opisanie-i-zakrep-telegram-kanala-cto-napisat"><span aria-hidden="true">04</span>Описание и закреп телеграм-канала: что написать</a></li><li><a href="#oblojka-i-profil-telegram-kanala-cvet-logotip-i"><span aria-hidden="true">05</span>Обложка и профиль телеграм-канала: цвет, логотип и обои</a></li><li><a href="#oformlenie-postov-v-telegrame-formatirovanie-obl"><span aria-hidden="true">06</span>Оформление постов в телеграме: форматирование, обложки и шрифты</a></li><li><a href="#sablony-dla-postov-i-storis-kanala"><span aria-hidden="true">07</span>Шаблоны для постов и сторис канала</a></li><li><a href="#kak-svazat-kanal-s-sajtom-i-drugimi-socsetami"><span aria-hidden="true">08</span>Как связать канал с сайтом и другими соцсетями</a></li><li><a href="#osibki-oformlenia-telegram-kanala"><span aria-hidden="true">09</span>Ошибки оформления телеграм-канала</a></li><li><a href="#kogda-zakazat-sablony-oformlenia-u-studii"><span aria-hidden="true">10</span>Когда заказать шаблоны оформления у студии</a></li></ol></nav>
+        <details class="art-toc-small"><summary>Содержание <span class="art-arrow" aria-hidden="true">+</span></summary><nav aria-label="Содержание"><ol><li><a href="#cto-vhodit-v-oformlenie-telegram-kanala"><span aria-hidden="true">01</span>Что входит в оформление телеграм-канала</a></li><li><a href="#limity-telegram-dla-kanala-cto-nazvano-v-dokumen"><span aria-hidden="true">02</span>Лимиты Telegram для канала: что названо в документации</a></li><li><a href="#avatarka-dla-telegram-kanala-i-nazvanie-kak-cita"><span aria-hidden="true">03</span>Аватарка для телеграм-канала и название: как читаются в списке чатов</a></li><li><a href="#opisanie-i-zakrep-telegram-kanala-cto-napisat"><span aria-hidden="true">04</span>Описание и закреп телеграм-канала: что написать</a></li><li><a href="#oblojka-i-profil-telegram-kanala-cvet-logotip-i"><span aria-hidden="true">05</span>Обложка и профиль телеграм-канала: цвет, логотип и обои</a></li><li><a href="#oformlenie-postov-v-telegrame-formatirovanie-obl"><span aria-hidden="true">06</span>Оформление постов в телеграме: форматирование, обложки и шрифты</a></li><li><a href="#sablony-dla-postov-i-storis-kanala"><span aria-hidden="true">07</span>Шаблоны для постов и сторис канала</a></li><li><a href="#kak-svazat-kanal-s-sajtom-i-drugimi-socsetami"><span aria-hidden="true">08</span>Как связать канал с сайтом и другими соцсетями</a></li><li><a href="#osibki-oformlenia-telegram-kanala"><span aria-hidden="true">09</span>Ошибки оформления телеграм-канала</a></li><li><a href="#kogda-zakazat-sablony-oformlenia-u-studii"><span aria-hidden="true">10</span>Когда заказать шаблоны оформления у студии</a></li></ol></nav></details>
+      </aside>
+      
+      <div class="art-body">
+        
+        <h2 id="cto-vhodit-v-oformlenie-telegram-kanala">Что входит в оформление телеграм-канала</h2>
+<p>Оформление телеграм-канала (тг-канала) — это всё, что подписчик видит до первого прочитанного поста: аватар, название, описание, закреплённое сообщение и внешний вид профиля. Потом к ним добавляется то, что он видит каждый день: шаблон постов.</p>
+<p>Оформляют канал в таком порядке.</p>
+<ol class="art-steps">
+<li>Название: как у бренда в других соцсетях, до 128 знаков. По нему канал находят и узнают.</li>
+<li>Аватар: один крупный знак из логотипа на спокойном фоне. Мелкая надпись в маленьком окошке превращается в пятно.</li>
+<li>Описание: чей канал, о чём он и что получит подписчик, до 255 знаков. По нему человек решает, подписываться ли.</li>
+<li>Закреп: приветствие, рубрики со ссылками и контакт. Новый подписчик сразу видит, куда пришёл.</li>
+<li>Профиль: цвет, логотип и обои, когда канал набрал уровень. Они продолжают стиль бренда в шапке канала.</li>
+<li>Шаблон постов: два-три приёма форматирования и одна сетка обложек. Так лента выглядит как один бренд.</li>
+</ol>
+<p class="art-key">Канал бренда выглядит как один бренд, когда все шесть шагов сделаны по одному стилю.<br/>Если стиль уже есть, оформление — это перенос, а не новая разработка.</p>
+<p>Так устроен и перезапуск соцсетей Ecomily: мы разработали стратегию продвижения, организовали продакшн фотоконтента, создали дизайн на основе фирменного стиля и добавили креативы для рекламы (<a href="/portfolio/ecomily">кейс</a>). Для канала порядок тот же: сначала стиль, потом его перенос в аватар, закреп и посты.</p>
+<h2 id="limity-telegram-dla-kanala-cto-nazvano-v-dokumen">Лимиты Telegram для канала: что названо в документации</h2>
+<p>Лимиты сверены 30 ноября 2026 года по документации Telegram, ссылки внизу статьи. Некоторые цифры относятся к Bot API: они действуют, когда посты публикуют через бота или сервис отложенного постинга. Для приложения такие пределы в документации не названы.</p>
+<div class="tablewrap art-compare-desktop"><table aria-label="Лимиты Telegram для канала: что названо в документации" class="art-compare">
+<thead>
+<tr><th scope="col">Элемент</th><th scope="col">Что называет Telegram</th><th scope="col">Что делаем мы</th></tr>
+</thead>
+<tbody>
+<tr><td><span class="art-rowlab"><svg aria-hidden="true" class="art-doc-icon art-doc-icon--row" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 60 60"><path d="M8 31 31 8h19v20L27 51Z"></path><circle cx="41" cy="18" r="3.5"></circle></svg><span>Название</span></span></td><td>От 1 до 128 знаков</td><td>Короткое, как у бренда</td></tr>
+<tr><td><span class="art-rowlab"><svg aria-hidden="true" class="art-doc-icon art-doc-icon--row" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 60 60"><path d="M8 12h44v26H27L15 49V38H8Z"></path><path d="M17 22h26M17 29h17"></path></svg><span>Описание</span></span></td><td>До 255 знаков</td><td>Чей канал, о чём, что получит подписчик</td></tr>
+<tr><td><span class="art-rowlab"><svg aria-hidden="true" class="art-doc-icon art-doc-icon--row" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 60 60"><path d="M30 52S13 34 13 23a17 17 0 0 1 34 0c0 11-17 29-17 29Z"></path><circle cx="30" cy="23" r="6"></circle></svg><span>Подпись к фото и видео</span></span></td><td>До 1024 знаков, у Premium до 4096</td><td>Длинный текст отдельным постом</td></tr>
+<tr><td><span class="art-rowlab"><svg aria-hidden="true" class="art-doc-icon art-doc-icon--row" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 60 60"><path d="m8 11 44-2-1 42-42-1ZM23 11l1 39m14-39-1 39M9 23l42 1M10 37l41-1" fill="none"></path></svg><span>Фото через бота</span></span></td><td>До 10 МБ, сумма сторон до 10 000 px, соотношение сторон не больше 20</td><td>Один формат обложек на весь канал, например 1:1 или 16:9</td></tr>
+<tr><td><span class="art-rowlab"><svg aria-hidden="true" class="art-doc-icon art-doc-icon--row" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 60 60"><circle cx="30" cy="19" r="8"></circle><path d="M13 51q1-17 17-17t17 17"></path></svg><span>Аватар</span></span></td><td>Размер не назван</td><td>Квадрат от 1024 px, проверка в приложении</td></tr>
+<tr><td><span class="art-rowlab"><svg aria-hidden="true" class="art-doc-icon art-doc-icon--row" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 60 60"><path d="M30 8C17 8 8 17 8 29s9 22 21 22c4 0 5-3 3-6-2-4 0-7 5-7h6c5 0 9-4 9-9C52 17 42 8 30 8Z"></path><circle cx="19" cy="27" r="3"></circle><circle cx="27" cy="18" r="3"></circle><circle cx="39" cy="20" r="3"></circle></svg><span>Цвет, логотип, обои профиля</span></span></td><td>Открываются с уровнем канала, пороги не названы</td><td>Цвет из палитры бренда</td></tr>
+</tbody>
+</table></div><div class="art-compare-mobile"><section class="art-compare-card"><p aria-level="3" class="art-compare-card__t" role="heading">Что называет Telegram</p><dl><dt>Название</dt><dd>От 1 до 128 знаков</dd><dt>Описание</dt><dd>До 255 знаков</dd><dt>Подпись к фото и видео</dt><dd>До 1024 знаков, у Premium до 4096</dd><dt>Фото через бота</dt><dd>До 10 МБ, сумма сторон до 10 000 px, соотношение сторон не больше 20</dd><dt>Аватар</dt><dd>Размер не назван</dd><dt>Цвет, логотип, обои профиля</dt><dd>Открываются с уровнем канала, пороги не названы</dd></dl></section><section class="art-compare-card"><p aria-level="3" class="art-compare-card__t" role="heading">Что делаем мы</p><dl><dt>Название</dt><dd>Короткое, как у бренда</dd><dt>Описание</dt><dd>Чей канал, о чём, что получит подписчик</dd><dt>Подпись к фото и видео</dt><dd>Длинный текст отдельным постом</dd><dt>Фото через бота</dt><dd>Один формат обложек на весь канал, например 1:1 или 16:9</dd><dt>Аватар</dt><dd>Квадрат от 1024 px, проверка в приложении</dd><dt>Цвет, логотип, обои профиля</dt><dd>Цвет из палитры бренда</dd></dl></section></div>
+<p>Размера обложки канала в документации нет: блог Telegram описывает оформление шапки профиля цветом и логотипом.</p>
+<h2 id="avatarka-dla-telegram-kanala-i-nazvanie-kak-cita">Аватарка для телеграм-канала и название: как читаются в списке чатов</h2>
+<div class="art-split">
+<figure class="art-ill art-ill--avatar-in-list"><img alt="Вешалка с пятью пальто: на четырёх пальто значки с мелкими точками и чёрточками, на пятом один крупный простой круглый значок, на который указывает рука" decoding="async" height="1400" loading="lazy" src="/img/avatar-in-list-bec93458-1120.webp" width="1120"/></figure>
+<div>
+<p>Аватар виден в списке чатов и в поиске, места на нём мало. Работает один крупный знак на спокойном фоне.</p>
+<ul class="art-dots">
+<li>Берите знак из логотипа, а не весь логотип: мелкая надпись в маленьком окошке превращается в пятно.</li>
+<li>Фон и цвет — из палитры бренда, чтобы канал совпадал с сайтом и сообществом.</li>
+<li>Название канала совпадает с названием бренда в других соцсетях. Telegram допускает до 128 знаков, но короткое название проще узнать и найти.</li>
+</ul>
+<p>Размер аватара документация не называет. Загрузите квадрат от 1024×1024 px и держите знак ближе к центру: приложение может обрезать углы квадрата. Посмотрите на телефоне, как он выглядит в списке чатов, в профиле и рядом с другими каналами. Это рекомендация студии, не требование площадки.</p>
+</div>
+</div>
+<p>Знак для аватара удобно держать в наборе. Для канала «Дзен, что нового» мы сдали набор круглых элементов: тот же принцип подходит аватару, где один знак стоит в круге на спокойном фоне (<a href="/portfolio/dzen-chto-novogo">кейс</a>).</p>
+<figure><img alt="Три круглых элемента на бежевом фоне: раскрытая книга на оранжевом круге, тёмная четырёхконечная звезда в оранжевом контуре и ветка с листьями в таком же контуре" decoding="async" height="800" loading="lazy" src="/img/rectangle_106-67744026-1720.webp" width="1720"/><figcaption>«Дзен, что нового»: набор круглых элементов.</figcaption></figure>
+<h2 id="opisanie-i-zakrep-telegram-kanala-cto-napisat">Описание и закреп телеграм-канала: что написать</h2>
+<div class="art-split">
+<div>
+<p>Описание канала занимает до 255 знаков: так записано в методе setChatDescription Bot API. Советуем потратить эти знаки на три ответа: чей канал, о чём он и что подписчик получит. Если у бренда есть сайт, добавьте адрес.</p>
+<p>Закреп — это сообщение, которое остаётся над лентой. Telegram хранит список закреплённых сообщений, поэтому закрепить можно не одно. Главным сделайте сообщение для нового подписчика: приветствие и навигацию.</p>
+<ul class="art-dots">
+<li>Приветствие в одну фразу: чем канал полезен.</li>
+<li>Рубрики со ссылками на самые сильные посты.</li>
+<li>Контакт для связи: человек, бот или форма на сайте.</li>
+</ul>
+</div>
+<figure class="art-ill art-ill--pinned-note"><img alt="Пробковая доска: большой лист пришпилен одной толстой кнопкой над лентой маленьких бумажек, которые по краям загибаются" decoding="async" height="1400" loading="lazy" src="/img/pinned-note-95fdf6f1-1120.webp" width="1120"/></figure>
+</div>
+<p>Если закреп с картинкой, помните про подпись: у обычного аккаунта она ограничена 1024 знаками, у Premium — 4096. Предлагать купить прямо в закрепе или нет, зависит от задачи канала. Начинайте с навигации: подписчик сначала должен понять, куда пришёл. Закреп обновляют, когда меняются рубрики, контакты или формат.</p>
+<h2 id="oblojka-i-profil-telegram-kanala-cvet-logotip-i">Обложка и профиль телеграм-канала: цвет, логотип и обои</h2>
+<p>Telegram позволяет оформить профиль канала: выбрать цвет и логотип обложки профиля, эмодзи-статус и обои, которые видят все, кто открывает канал. Настройки лежат в профиле канала, в разделе оформления (в блоге Telegram — Channel Settings → Appearance).</p>
+<figure><img alt="Логотип «Яндекс Дзен» на белой плашке поверх тёмного узора из скруглённых квадратов" decoding="async" height="710" loading="lazy" src="/img/rectangle_95-2f46cac8-1680.webp" width="1680"/><figcaption>Яндекс Дзен: знак на фоне из фирменного узора. Тот же приём подходит для профиля канала: узор фоном, знак поверх (<a href="/portfolio/yandex-dzen">кейс</a>).</figcaption></figure>
+<p>Часть настроек открывается по уровням: канал набирает их благодаря бустам подписчиков или розыгрышам (<a href="https://telegram.org/blog/posts-in-stories-and-more" rel="noopener">блог Telegram, 23 декабря 2023 ↗</a>).</p>
+<p>Пороги уровней в документации не названы числами: сверяйтесь с настройками своего канала. Мы советуем выбирать из того, что предлагает Telegram, цвет, ближайший к фирменному, и логотип, который не спорит со знаком на аватаре.</p>
+<p class="art-key">Часть настроек профиля открывается только по уровням канала.<br/>Пока уровня нет, главную работу делают аватар, описание и закреп.</p>
+<h2 id="oformlenie-postov-v-telegrame-formatirovanie-obl">Оформление постов в телеграме: форматирование, обложки и шрифты</h2>
+<p>Дизайн постов в телеграме начинается с двух видов: текст и картинка с подписью. Оформление текста в телеграме — это встроенное форматирование. Telegram поддерживает жирный и курсив, подчёркивание и зачёркивание, цитату, скрытый текст, код и ссылки (<a href="https://core.telegram.org/api/entities" rel="noopener">core.telegram.org/api/entities ↗</a>).</p>
+<p>Советуем выбрать два-три приёма и применять их во всех постах: например, жирный заголовок, цитата для вывода и ссылка в конце. У постов с картинкой фиксируют обложку: сетку, шрифт заголовка, цвет фона и место знака.</p>
+<figure class="art-ill art-ill--stamp-sheet"><img alt="Лист из десяти марок с одинаковой перфорированной рамкой и разными картинками; рука отрывает одну марку по перфорации" decoding="async" height="840" loading="lazy" src="/img/stamp-sheet-a2d106ac-1920.webp" width="1920"/></figure>
+<div class="art-case" data-case="dzen-chto-novogo">
+<h3>«Дзен, что нового»: разные материалы, один канал</h3>
+<p>Это канал на платформе Дзен, не в Telegram, но задача та же: новости, функции платформы и истории блогеров должны выглядеть как один канал, у которого более 120 тысяч человек аудитории. Как устроена стилистика целиком, разобрано в статье <a href="/blog/chto-takoe-ajdentika">про айдентику</a>; здесь то, что можно взять в посты.</p>
+<ul class="art-dots">
+<li>Обложки для статей сделали в формате 16:9 на цветных фонах из небольшого набора: терракотовом, тёмно-синем, сиреневом, песочном и серо-голубом. Фон меняется от сюжета к сюжету, а приём остаётся тем же.</li>
+<li>К обложкам сдали серию из девяти иллюстраций и оформление для разбивки публикаций.</li>
+<li>По этим правилам команда канала может собрать любую новую обложку. Подробнее — в <a href="/portfolio/dzen-chto-novogo">кейсе «Дзен, что нового»</a>.</li>
+</ul>
+</div>
+<figure><img alt="Обложка «Дзен, что нового»: коллаж из голубого глаза, чёрно-белой рыбы, журнала с портретом и стопки строительных материалов на оранжевом фоне; по краям телефоны, зачёркнутые синими крестами" decoding="async" height="800" loading="lazy" src="/img/rectangle_66-e122b152-1720.webp" width="1720"/><figcaption>«Дзен, что нового»: обложка в коллажной стилистике.</figcaption></figure>
+<p>В Telegram формат обложки не задан, поэтому 16:9 из кейса — не требование площадки, а пример выбора: один формат на весь канал.</p>
+<aside class="art-cta-in"><p>Нужен единый вид для канала, сообщества и сторис? Опишите в брифе, где вы публикуетесь и какие рубрики ведёте, и мы предложим состав шаблонов.</p><a class="art-btn art-btn--inline" href="/brif">заполнить бриф <span class="art-arrow" aria-hidden="true">↗</span></a></aside>
+<h2 id="sablony-dla-postov-i-storis-kanala">Шаблоны для постов и сторис канала</h2>
+<p>Шаблон превращает оформление из одноразового макета в правила. Так шла работа для Яндекс Дзена: после согласования концепции стиля был этап тестирования, затем мы подготовили визуал для постов и сторис в соцсетях (<a href="/portfolio/yandex-dzen">кейс</a>).</p>
+<p>Общая часть шаблона (сетка, шрифты, цвета, правила для фото) разобрана в статье <a href="/blog/dizajn-karuseli">про дизайн карусели</a>. Для канала добавьте три вещи.</p>
+<ul class="art-checks">
+<li>Типы постов: анонс, длинный текст, подборка, цитата, итоги.</li>
+<li>Два-три приёма форматирования текста, которые повторяются во всех постах.</li>
+<li>Шаблон закрепа, который обновляют без дизайнера.</li>
+</ul>
+<p>Сторис канала — отдельный вертикальный формат со своими правилами: у него свой шаблон и безопасные зоны. Каналы могут публиковать сторис после набора уровней: по документации Telegram, с каждым бустом канал получает ещё одну сторис в день (<a href="https://core.telegram.org/api/boost" rel="noopener">core.telegram.org/api/boost ↗</a>).</p>
+<h2 id="kak-svazat-kanal-s-sajtom-i-drugimi-socsetami">Как связать канал с сайтом и другими соцсетями</h2>
+<div class="art-split">
+<figure class="art-ill art-ill--kites"><img alt="Рука держит одну катушку, от неё к небу тянутся четыре бумажных змея разной формы с одинаковыми полосатыми хвостами" decoding="async" height="1400" loading="lazy" src="/img/kites-240642fe-1120.webp" width="1120"/></figure>
+<div>
+<p>Канал должен узнаваться по тем же признакам, что сайт и сообщество: знак, палитра, название. У публичного канала есть имя пользователя и ссылка вида t.me/имя (<a href="https://telegram.org/faq_channels" rel="noopener">FAQ Telegram о каналах ↗</a>). Держите имя таким же, как в других соцсетях.</p>
+<ul class="art-dots">
+<li>Подписи администраторов можно включить: тогда рядом со счётчиком просмотров виден автор поста. Решите, говорит канал голосом бренда или конкретного человека.</li>
+<li>К каналу подключают группу обсуждения: у каждого поста появляется кнопка комментариев. Аватар и описание группы оформляют по тем же правилам.</li>
+<li>Порядок оформления сообщества ВКонтакте с размерами разобран в статье про <a href="/blog/oformlenie-gruppy-vkontakte">оформление группы ВКонтакте</a>: площадки отличаются размерами, а знак и палитра остаются теми же.</li>
+</ul>
+</div>
+</div>
+<p>Канал редко живёт один. Для Яндекс Дзена мы отвечали за креатив визуального контента официальных соцплощадок, среди которых ВКонтакте и Telegram: наши дизайнеры создавали для них статичные картинки, анимацию и motion-дизайн (<a href="/portfolio/yandex-dzen">кейс Яндекс Дзена</a>).</p>
+<p>Для команды, которая выпускает посты на нескольких площадках, соберите гайдбук для соцсетей. В нём можно записать, какие шаблоны брать для каждой рубрики и что в них менять.</p>
+<h2 id="osibki-oformlenia-telegram-kanala">Ошибки оформления телеграм-канала</h2>
+<div class="art-split">
+<div>
+<ul class="art-dots">
+<li>На аватаре мелкая надпись: в списке чатов она превращается в пятно.</li>
+<li>Описание пустое или состоит из общих слов вроде «всё о бизнесе»: подписчик не понимает, зачем он здесь.</li>
+<li>Закреп устарел: в нём рубрики, которых давно нет, и ссылки на прошлые акции.</li>
+<li>Каждый пост в новой рамке и новом шрифте: лента не складывается в систему.</li>
+<li>Текст и картинка в одном посте не помещаются в лимит подписи, и пост приходится резать.</li>
+<li>Профиль канала оформлен в одной палитре, а посты в другой.</li>
+</ul>
+</div>
+<figure><img alt="Рука держит телефон с лентой Яндекс Дзена в соцсети: пост с картинкой в фирменных цветах" decoding="async" height="842" loading="lazy" src="/img/rectangle_63_0-ee7009e4-842.webp" width="842"/><figcaption>Яндекс Дзен: посты для официальных соцсетей в одном шаблоне, поэтому лента читается как один бренд (<a href="/portfolio/yandex-dzen">кейс</a>).</figcaption></figure>
+</div>
+<p class="art-key">Большинство ошибок видно на телефоне за минуту.<br/>Откройте канал как подписчик и пройдите по аватару, описанию, закрепу и трём последним постам.</p>
+<h2 id="kogda-zakazat-sablony-oformlenia-u-studii">Когда заказать шаблоны оформления у студии</h2>
+<p>Канал можно оформить самим, если в нём один формат постов, а фирменный стиль у бренда уже есть. Советуем подключать студию, если верно что-то из трёх.</p>
+<ul class="art-dots">
+<li>Канал ведут несколько человек, и посты выходят в разном виде.</li>
+<li>Постов, сторис и каруселей нужно много каждую неделю, а макеты не успевают за контент-планом.</li>
+<li>У канала свой ритм рубрик и закреп, который надо обновлять, а дизайнера под рукой нет.</li>
+</ul>
+<p>Регулярная работа не обязана начинаться с канала. Проект SOUS мы вели больше года: в работу входили сопровождение соцсетей и анимация для публикаций, а единая концепция позволяла заведению держать одну стилистику на разных площадках. Для проекта «Активация» мы делали дизайн сайта и постпродакшн видеолекций, и в работу передали ещё и социальные сети.</p>
+<p>Мы делаем <a href="/uslugi/dizajn-dlya-smm">дизайн для соцсетей</a>: шаблоны постов, каруселей и сторис и регулярные макеты по контент-плану. Оформление одной соцсети обычно занимает 2–3 недели. Что войдёт в работу по каналу (аватар, шаблон закрепа, обложки постов), решаем после брифа. Если стиля у бренда ещё нет, начните с <a href="/uslugi/firmennyj-stil">фирменного стиля</a>: канал соберётся на его основе быстрее. Что такое стиль и из чего он состоит, написано в статье <a href="/blog/chto-takoe-ajdentika">про айдентику</a>.</p>
+<p class="art-credit">Лимиты и правила Telegram: <a href="https://core.telegram.org/bots/api" rel="noopener">Bot API ↗</a>, <a href="https://core.telegram.org/api/config" rel="noopener">конфигурация API ↗</a>, <a href="https://core.telegram.org/api/entities" rel="noopener">форматирование текста ↗</a>, <a href="https://core.telegram.org/api/boost" rel="noopener">бусты каналов ↗</a>, <a href="https://telegram.org/faq_channels" rel="noopener">FAQ о каналах ↗</a>, <a href="https://telegram.org/blog/posts-in-stories-and-more" rel="noopener">блог Telegram ↗</a>. Сверено 30 ноября 2026.</p>
+
+      </div>
+    </div>
+
+    
+    <section class="art-faq art-section" aria-labelledby="art-faq-h">
+      <div class="art-faq-aside"><h2 class="art-title" id="art-faq-h">Частые вопросы</h2></div>
+      <div class="art-dialog">
+        <details open><summary>Как оформить телеграм-канал?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">Задайте название, загрузите аватар, заполните описание, закрепите сообщение с навигацией, настройте профиль и публикуйте посты по одному шаблону.</div></details><details><summary>Какой размер аватарки для телеграм-канала?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">Загрузите квадрат от 1024×1024 px: размер аватара Telegram в документации не называет, это рекомендация студии. Проверьте на телефоне, как знак выглядит в списке чатов.</div></details><details><summary>Какой размер обложки телеграм-канала?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">Размера обложки в документации Telegram нет: профиль канала оформляют цветом, логотипом и обоями. Для картинок к постам советуем один формат на весь канал, например квадрат 1:1 или горизонталь 16:9: это рекомендация студии.</div></details><details><summary>Что писать в описании телеграм-канала?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">Ответьте на три вопроса: чей канал, о чём он и что подписчик получит. Длина описания — до 255 знаков: общие фразы вроде «всё о бизнесе» лучше заменить конкретикой.</div></details><details><summary>Что должно быть в закрепе канала?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">Приветствие в одну фразу, рубрики со ссылками на посты и контакт для связи. Обновляйте закреп, когда меняются рубрики или формат канала.</div></details><details><summary>Как сделать красивое оформление постов в телеграме?<span class="art-arrow" aria-hidden="true">+</span></summary><div class="art-answer">Выберите два-три приёма из встроенного форматирования Telegram и применяйте их во всех постах: например, жирный заголовок и цитату для вывода. Для постов с картинкой зафиксируйте сетку обложки, шрифт и цвет.</div></details>
+      </div>
+    </section>
+    
+
+    
+    <aside class="art-author art-section" aria-label="Автор статьи">
+      <img src="/img/mikhail-solodin-bw-2b06b88b-480.webp" alt="Михаил Солодин" class="art-avatar" loading="lazy" decoding="async" width="480" height="480" sizes="72px">
+      <div class="art-bio"><p class="art-byline">автор</p><a class="art-name" href="/about">Михаил Солодин</a><p>Основатель и CEO Balance Buro</p></div>
+    </aside>
+    
+
+    
+    <section class="art-section art-cases" aria-labelledby="art-cases-h">
+      <h2 class="art-title" id="art-cases-h">Посмотрите <span>наши проекты</span></h2>
+      <div class="art-grid art-grid--6">
+        <a class="art-case" href="/portfolio/dzen-chto-novogo"><div class="art-case-img"><img src="/img/8-7adc6f9e-1440.webp" alt="Дзен: «Что нового»" loading="lazy" decoding="async" width="1440" height="1000" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/8-7adc6f9e-640.webp 640w, /img/8-7adc6f9e-1280.webp 1280w, /img/8-7adc6f9e-1440.webp 1440w"></div><div class="art-case-copy"><h3>Дзен: «Что нового»</h3><span class="art-arrow" aria-hidden="true">↗</span><p>дизайн</p></div></a><a class="art-case" href="/portfolio/yandex-dzen"><div class="art-case-img"><img src="/img/3-f72600e5-1120.webp" alt="Яндекс Дзен" loading="lazy" decoding="async" width="1120" height="1440" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/3-f72600e5-640.webp 640w, /img/3-f72600e5-1120.webp 1120w"></div><div class="art-case-copy"><h3>Яндекс Дзен</h3><span class="art-arrow" aria-hidden="true">↗</span><p>креативная концепция, дизайн, моушн</p></div></a><a class="art-case" href="/portfolio/ecomily"><div class="art-case-img"><img src="/img/5-2c2782af-1440.webp" alt="Ecomily" loading="lazy" decoding="async" width="1440" height="1000" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/5-2c2782af-640.webp 640w, /img/5-2c2782af-1280.webp 1280w, /img/5-2c2782af-1440.webp 1440w"></div><div class="art-case-copy"><h3>Ecomily</h3><span class="art-arrow" aria-hidden="true">↗</span><p>продакшн, моушн, дизайн для smm</p></div></a><a class="art-case" href="/portfolio/sous"><div class="art-case-img"><img src="/img/12-926558e8-1440.webp" alt="Ресторан Sous" loading="lazy" decoding="async" width="1440" height="1000" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/12-926558e8-640.webp 640w, /img/12-926558e8-1280.webp 1280w, /img/12-926558e8-1440.webp 1440w"></div><div class="art-case-copy"><h3>Ресторан Sous</h3><span class="art-arrow" aria-hidden="true">↗</span><p>дизайн, продакшн</p></div></a><a class="art-case" href="/portfolio/activation"><div class="art-case-img"><img src="/img/2-9bcdbeb0-1120.webp" alt="Активация" loading="lazy" decoding="async" width="1120" height="1440" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/2-9bcdbeb0-640.webp 640w, /img/2-9bcdbeb0-1120.webp 1120w"></div><div class="art-case-copy"><h3>Активация</h3><span class="art-arrow" aria-hidden="true">↗</span><p>разработка платформы, брендинг, дизайн для smm, моушн</p></div></a><a class="art-case" href="/portfolio/yandex-business"><div class="art-case-img"><img src="/img/1-f4b3ed86-1440.webp" alt="Яндекс Бизнес" loading="lazy" decoding="async" width="1440" height="1000" sizes="(max-width:559px) calc(100vw - 48px), (max-width:959px) 45vw, 32vw" srcset="/img/1-f4b3ed86-640.webp 640w, /img/1-f4b3ed86-1280.webp 1280w, /img/1-f4b3ed86-1440.webp 1440w"></div><div class="art-case-copy"><h3>Яндекс Бизнес</h3><span class="art-arrow" aria-hidden="true">↗</span><p>креативная концепция, дизайн для smm, моушн</p></div></a>
+      </div>
+    </section>
+    
+
+    
+    <section class="art-section art-related" aria-labelledby="art-related-h">
+      <h2 class="art-title" id="art-related-h">Почитайте <span>ещё наши статьи</span></h2>
+      <div class="art-related__list">
+        <a class="art-row" href="/blog/oformlenie-gruppy-vkontakte"><div class="art-thumb" aria-hidden="true"><img src="/img/oformlenie-gruppy-vkontakte-9b3c610d-1600.webp" alt="" loading="lazy" decoding="async" width="1600" height="900" sizes="(max-width:599px) 96px, 160px" srcset="/img/oformlenie-gruppy-vkontakte-9b3c610d-640.webp 640w, /img/oformlenie-gruppy-vkontakte-9b3c610d-1280.webp 1280w, /img/oformlenie-gruppy-vkontakte-9b3c610d-1600.webp 1600w"></div><div class="art-related-copy"><h3>Оформление группы ВКонтакте для бизнеса: что сделать и в каком порядке</h3><time datetime="2026-12-11">11 декабря 2026</time></div><span class="art-arrow" aria-hidden="true">↗</span></a><a class="art-row" href="/blog/dizajn-karuseli"><div class="art-thumb" aria-hidden="true"><img src="/img/dizajn-karuseli-96d0dff7-1600.webp" alt="" loading="lazy" decoding="async" width="1600" height="900" sizes="(max-width:599px) 96px, 160px" srcset="/img/dizajn-karuseli-96d0dff7-640.webp 640w, /img/dizajn-karuseli-96d0dff7-1280.webp 1280w, /img/dizajn-karuseli-96d0dff7-1600.webp 1600w"></div><div class="art-related-copy"><h3>Дизайн карусели для ВК и Telegram: структура, сетка и ошибки</h3><time datetime="2026-12-21">21 декабря 2026</time></div><span class="art-arrow" aria-hidden="true">↗</span></a><a class="art-row" href="/blog/chto-takoe-ajdentika"><div class="art-thumb" aria-hidden="true"><img src="/img/chto-takoe-ajdentika-a5e0618c-1600.webp" alt="" loading="lazy" decoding="async" width="1600" height="900" sizes="(max-width:599px) 96px, 160px" srcset="/img/chto-takoe-ajdentika-a5e0618c-640.webp 640w, /img/chto-takoe-ajdentika-a5e0618c-1280.webp 1280w, /img/chto-takoe-ajdentika-a5e0618c-1600.webp 1600w"></div><div class="art-related-copy"><h3>Что такое айдентика и чем она отличается от фирменного стиля</h3><time datetime="2026-12-02">2 декабря 2026</time></div><span class="art-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    
+
+    <aside class="art-cta art-section" aria-label="Обсудить проект">
+      <div class="bb-drop bb-drop--cta" aria-hidden="true"></div>
+      <p class="art-cta-title">Ответим очень быстро.<br>Смета — после брифа.</p>
+      <div class="art-cta-btns">
+        <a class="art-btn art-btn--dark" href="/brif">заполнить бриф <span class="art-arrow" aria-hidden="true">↗</span></a>
+        <a class="art-btn art-btn--outline" href="https://t.me/Misolodin" target="_blank" rel="noopener">написать в&nbsp;Telegram <span class="art-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+  </article>
+</div>
+<script>(()=>{const ap=document.querySelector(".art-page"),al=[...ap.querySelectorAll(".art-toc a")];const ai=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)al.forEach(a=>{if(a.hash==="#"+e.target.id)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")})}),{rootMargin:"-12% 0px -70% 0px"});ap.querySelectorAll(".art-body h2").forEach(h=>ai.observe(h));})();</script>
+
+</main>
+<footer>
+  <section class="foot" aria-label="Связаться с нами">
+    <div class="marquee" aria-hidden="true"><span>давайте работать вместе / давайте работать вместе / давайте работать вместе / давайте работать вместе / </span><span>давайте работать вместе / давайте работать вместе / давайте работать вместе / давайте работать вместе / </span></div>
+    <div class="wrap">
+      <div class="foot__grid">
+        <div><span class="foot__k">классика</span><a class="foot__big foot__mail" href="mailto:info@balanceburo.ru">info@balanceburo.ru</a></div>
+        <div><span class="foot__k">чат</span><a class="foot__big foot__tg" href="https://t.me/Misolodin" rel="noopener">telegram</a></div>
+        <div><span class="foot__k">обратная связь</span>
+          <form class="qform" data-lead="footer" novalidate>
+            <label class="visually-hidden" for="q-contact">E-mail или телефон</label>
+            <input id="q-contact" name="contact" type="text" placeholder="e-mail / номер" autocomplete="email" required minlength="5">
+            <span class="hp"><input name="website" tabindex="-1" autocomplete="off"></span>
+            <button type="submit" aria-label="Отправить">→</button>
+          </form>
+          <div class="qform__ok" role="status"></div>
+        </div>
+      </div>
+      <div class="foot__row2">
+        <div><p class="foot__tag">ТЗ — ваше, идеи — наши, восхищение — всех остальных</p><a class="btn" href="/brif">заполнить бриф</a></div>
+        <div class="foot__cols">
+          <div><span class="foot__k">навигация</span><ul><li><a href="/about">агентство</a></li><li><a href="/portfolio">проекты</a></li><li><a href="/uslugi">услуги</a></li><li><a href="/blog">блог</a></li></ul></div>
+          <div><span class="foot__k">офисы</span><ul><li>воронеж</li><li>москва</li></ul></div>
+        </div>
+        <div class="foot__up"><span>вверх</span><a href="#main" aria-label="Наверх">↑</a></div>
+      </div>
+    </div>
+  </section>
+  <div class="legal">
+    <div class="legal__brand"><b>BALANCE/BURO</b><span class="sub">CREATIVE AGENCY</span></div>
+    <div class="legal__mid">дизайн для smm, брендинг, продакшн, моушн, веб-дизайн<br><a href="/privacy">политика обработки персональных данных</a></div>
+    <div class="legal__req">ИП Солодин Михаил Дмитриевич<br>ИНН 366523952001 · ОГРНИП 318366800107819<br>© 2026 все права защищены</div>
+  </div>
+</footer>
+<div class="cta-bar"><a class="btn btn--light" href="/brif">обсудить проект</a><a class="btn btn--ghost" href="https://t.me/Misolodin" target="_blank" rel="noopener">Telegram</a></div>
+<aside class="cookie-banner" data-cookie-banner aria-label="Cookie" hidden><p>Мы используем cookie, чтобы сайт работал и&nbsp;мы понимали, что улучшить. Подробнее в&nbsp;<a href="/privacy">политике</a>.</p><button class="svc-btn" type="button" data-cookie-accept><span>Хорошо</span><span class="sv19" aria-hidden="true">↗</span></button></aside>
+<script src="/assets/js/motion.js?v=202612281000" defer></script>
+<script src="/assets/js/site.js?v=202612281000" defer></script>
+</body>
+</html>

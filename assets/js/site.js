@@ -110,3 +110,25 @@
     });
   });
 })();
+;
+(() => {
+  for (const button of document.querySelectorAll('.rd-copy')) {
+    const panel = button.closest('.rd-shell');
+    const code = panel.querySelector('code');
+    const status = panel.querySelector('.rd-status');
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+        status.textContent = 'Команда скопирована';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(code);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = 'Команда выделена. Нажмите Ctrl+C или ⌘C либо выберите «Скопировать».';
+      }
+    });
+  }
+})();
